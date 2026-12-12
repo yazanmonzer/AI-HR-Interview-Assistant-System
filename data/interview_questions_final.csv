@@ -1,0 +1,805 @@
+question,reference_answer,job_role,difficulty,framework,type
+What is Laravel and why is it used?,Laravel is a PHP framework used to build web applications using MVC architecture.,Backend Developer,Beginner,Laravel,normal
+What is the role of Composer in Laravel?,Composer manages Laravel’s dependencies and packages.,Backend Developer,Beginner,Laravel,normal
+Explain the MVC architecture in Laravel.,"MVC separates application logic (Model), UI (View), and request handling (Controller).",Backend Developer,Beginner,Laravel,normal
+How does Laravel handle routing?,Routes are defined in routes/web.php and map URLs to controllers or closures.,Backend Developer,Beginner,Laravel,normal
+What is a migration in Laravel?,A migration is a version-controlled way to modify the database schema.,Backend Developer,Beginner,Laravel,normal
+How do you rollback a migration?,Use php artisan migrate:rollback.,Backend Developer,Beginner,Laravel,normal
+What is a seeder in Laravel?,Seeders populate the database with sample or initial data.,Backend Developer,Beginner,Laravel,normal
+Purpose of the .env file?,It stores environment-specific configuration like DB credentials.,Backend Developer,Beginner,Laravel,normal
+What is Laravel Mix?,A wrapper around Webpack for managing frontend asset compilation.,Backend Developer,Beginner,Laravel,normal
+Difference between @include and @extends?,@extends is for template inheritance; @include inserts partial views.,Backend Developer,Beginner,Laravel,normal
+Creating a RESTful controller?,Use artisan make:controller --resource to scaffold a REST controller.,Backend Developer,Beginner,Laravel,normal
+What is Artisan in Laravel?,"Artisan is Laravel’s command-line tool that helps automate common tasks like migrations, controllers, and testing.",Backend Developer,Beginner,Laravel,normal
+How do you create a new Laravel project?,You can create a new Laravel project using Composer: composer create-project laravel/laravel project-name.,Backend Developer,Beginner,Laravel,normal
+Where are Laravel configuration files stored?,Configuration files are stored in the config/ directory.,Backend Developer,Beginner,Laravel,normal
+What is the purpose of routes/web.php?,routes/web.php is used to define routes for web interfaces that use sessions and CSRF protection.,Backend Developer,Beginner,Laravel,normal
+How do you return a JSON response in Laravel?,Use the response()->json() helper to return JSON data.,Backend Developer,Beginner,Laravel,normal
+What are Blade templates?,Blade is Laravel’s templating engine that provides syntax for template inheritance and rendering dynamic data.,Backend Developer,Beginner,Laravel,normal
+How do you serve a Laravel application locally?,You can run php artisan serve to start a local development server.,Backend Developer,Beginner,Laravel,normal
+What is the default database system in Laravel?,"By default, Laravel uses MySQL, but it also supports PostgreSQL, SQLite, and SQL Server.",Backend Developer,Beginner,Laravel,normal
+How do you check the Laravel version of a project?,Run php artisan --version to check the current Laravel version.,Backend Developer,Beginner,Laravel,normal
+Which Artisan command is used to create a new controller?,php artisan make:controller ControllerName,Backend Developer,Beginner,Laravel,code related
+How do you define a route in Laravel that responds to GET requests?,"Route::get('/path', [Controller::class, 'method']);",Backend Developer,Beginner,Laravel,code related
+Which command creates a new model in Laravel?,php artisan make:model ModelName,Backend Developer,Beginner,Laravel,code related
+What function is used in Blade to display a variable?,{{ variable }},Backend Developer,Beginner,Laravel,code related
+Which artisan command runs all outstanding migrations?,php artisan migrate,Backend Developer,Beginner,Laravel,code related
+Which method is used in Eloquent to retrieve all records from a model?,Model::all(),Backend Developer,Beginner,Laravel,code related
+What is a Service Provider in Laravel?,It bootstraps and registers services in the application container.,Backend Developer,Intermediate,Laravel,normal
+What is CSRF protection in Laravel?,Laravel uses CSRF tokens to prevent cross-site request forgery attacks.,Backend Developer,Intermediate,Laravel,normal
+How do you define a middleware in Laravel?,Middleware is created using artisan and registered in Kernel.php to filter HTTP requests.,Backend Developer,Intermediate,Laravel,normal
+What is Eloquent ORM?,Eloquent provides an ActiveRecord implementation for interacting with the database.,Backend Developer,Intermediate,Laravel,normal
+How do you define relationships in Eloquent?,"Using methods like hasOne, hasMany, belongsTo, and belongsToMany.",Backend Developer,Intermediate,Laravel,normal
+Difference between hasMany and belongsToMany?,hasMany defines one-to-many; belongsToMany defines many-to-many relationships.,Backend Developer,Intermediate,Laravel,normal
+How do you validate form input in Laravel?,Using the validate() method or FormRequest classes.,Backend Developer,Intermediate,Laravel,normal
+Difference between Auth::attempt() and Auth::login()?,attempt() checks credentials; login() logs in a user directly.,Backend Developer,Intermediate,Laravel,normal
+How does Laravel handle file uploads?,Using the store() method on uploaded files or manual move().,Backend Developer,Intermediate,Laravel,normal
+How do you schedule tasks in Laravel?,Using schedule() in Console Kernel with cron job pointing to artisan schedule:run.,Backend Developer,Intermediate,Laravel,normal
+Difference between resource and apiResource routes?,resource includes web views; apiResource is tailored for API-only routes.,Backend Developer,Intermediate,Laravel,normal
+How do you use Laravel’s Query Builder?,"It provides a fluent, chainable interface to build SQL queries.",Backend Developer,Intermediate,Laravel,normal
+What are accessors and mutators in Eloquent?,Accessors modify data when retrieved; mutators modify before storing.,Backend Developer,Intermediate,Laravel,normal
+How do you implement caching?,"Using Cache facade with supported drivers: file, database, Redis.",Backend Developer,Intermediate,Laravel,normal
+How do you test a controller in Laravel?,"Using PHPUnit with Laravel’s HTTP testing helpers like get(), post().",Backend Developer,Intermediate,Laravel,normal
+Creating a custom Artisan command?,Use artisan make:command and define logic in handle() method.,Backend Developer,Intermediate,Laravel,normal
+Purpose of Gate facade?,Defines authorization logic to check user abilities.,Backend Developer,Intermediate,Laravel,normal
+Handling localization in Laravel?,Using translation files in resources/lang directory and __() function.,Backend Developer,Intermediate,Laravel,normal
+Difference between softDeletes and forceDelete()?,softDeletes marks record as deleted; forceDelete removes it permanently.,Backend Developer,Intermediate,Laravel,normal
+Purpose of with() method?,Eager loads relationships to reduce N+1 queries.,Backend Developer,Intermediate,Laravel,normal
+How do events and listeners work?,Events represent something that occurred; listeners handle the response.,Backend Developer,Intermediate,Laravel,normal
+Use of when() in Query Builder?,Conditionally add clauses to a query based on logic.,Backend Developer,Intermediate,Laravel,normal
+How do queues work in Laravel?,Jobs are pushed to queue drivers and handled by workers asynchronously.,Backend Developer,Intermediate,Laravel,normal
+pluck() vs select()?,pluck() gets a single column as a list; select() gets full records/columns.,Backend Developer,Intermediate,Laravel,normal
+Using policies?,Define policy classes and associate them with models via AuthServiceProvider.,Backend Developer,Intermediate,Laravel,normal
+What is assertDatabaseHas()?,Checks if a record exists in database during test assertions.,Backend Developer,Intermediate,Laravel,normal
+Using FormRequest classes?,Extend Request classes for clean validation and authorization logic.,Backend Developer,Intermediate,Laravel,normal
+@can and @cannot in Blade?,Used to display content conditionally based on user permissions.,Backend Developer,Intermediate,Laravel,normal
+Dependency injection in controllers?,Use type-hinting in constructor or methods; Laravel resolves it automatically.,Backend Developer,Intermediate,Laravel,normal
+"In Laravel Eloquent, which method is used to get the first record that matches a condition?",Model::where(...)->first(),Backend Developer,Intermediate,Laravel,code related
+Which Laravel feature is used to protect routes so only authenticated users can access them?,Middleware,Backend Developer,Intermediate,Laravel,code related
+What is the correct way to define a one-to-many relationship in an Eloquent model?,return $this->hasMany(Model::class);,Backend Developer,Intermediate,Laravel,code related
+Which Artisan command is used to create a new migration file?,php artisan make:migration,Backend Developer,Intermediate,Laravel,code related
+"In Blade, which directive is used to extend a layout file?",@extends,Backend Developer,Intermediate,Laravel,code related
+Which Laravel collection method is used to filter items based on a condition?,filter(),Backend Developer,Intermediate,Laravel,code related
+What is Laravel Horizon?,A dashboard for monitoring and managing Laravel queue workers.,Backend Developer,Advanced,Laravel,normal
+How do you implement API authentication in Laravel?,Using Laravel Sanctum for SPA/token auth or Passport for OAuth2.,Backend Developer,Advanced,Laravel,normal
+Purpose of the boot() method in a model?,Used to define model event hooks like creating or updating.,Backend Developer,Advanced,Laravel,normal
+Difference between hasOneThrough and hasManyThrough?,hasOneThrough returns a single nested relation; hasManyThrough returns multiple.,Backend Developer,Advanced,Laravel,normal
+Purpose of broadcast()?,To send Laravel events to WebSocket listeners via Echo.,Backend Developer,Advanced,Laravel,normal
+Define a global scope?,Create a class implementing Scope and register via booted() in model.,Backend Developer,Advanced,Laravel,normal
+What does tap() do?,Allows actions on an object in a fluent chain without breaking it.,Backend Developer,Advanced,Laravel,normal
+bind vs singleton in service container?,singleton returns same instance; bind returns a new one each time.,Backend Developer,Advanced,Laravel,normal
+How is rate limiting implemented?,Define limiters using RateLimiter::for() and assign via middleware.,Backend Developer,Advanced,Laravel,normal
+What does lazy() in Collections do?,Processes items lazily for memory efficiency.,Backend Developer,Advanced,Laravel,normal
+What is Laravel Octane?,Laravel Octane boosts application performance by serving requests via high-powered application servers like Swoole or RoadRunner.,Backend Developer,Advanced,Laravel,normal
+Explain the difference between queued jobs and scheduled tasks in Laravel.,"Queued jobs run asynchronously through workers, while scheduled tasks run at specific intervals defined in the Console Kernel.",Backend Developer,Advanced,Laravel,normal
+How do you implement custom Blade directives?,You can register custom Blade directives in AppServiceProvider using Blade::directive().,Backend Developer,Advanced,Laravel,normal
+What are macroable classes in Laravel?,Macroable classes allow you to add custom methods to existing Laravel classes at runtime using the Macroable trait.,Backend Developer,Advanced,Laravel,normal
+How does Laravel handle multi-tenancy?,"Multi-tenancy can be implemented using separate databases, shared databases with tenant IDs, or packages like hyn/multi-tenant.",Backend Developer,Advanced,Laravel,normal
+Explain the difference between Laravel Sanctum and Passport in detail.,Sanctum is lightweight for SPAs and mobile APIs using tokens; Passport implements full OAuth2 for complex authentication flows.,Backend Developer,Advanced,Laravel,normal
+What are Laravel Jobs Batching?,"Job batching allows you to dispatch multiple jobs as a batch and monitor their completion, using Bus::batch().",Backend Developer,Advanced,Laravel,normal
+How do you implement custom cache drivers?,By extending the Illuminate\Cache\CacheManager and registering the driver in a service provider.,Backend Developer,Advanced,Laravel,normal
+What is the purpose of Laravel Telescope?,"Telescope is a debugging assistant that provides insights into requests, queries, exceptions, logs, and queue jobs.",Backend Developer,Advanced,Laravel,normal
+How does Laravel handle event broadcasting with Redis?,Laravel integrates with Redis and broadcasting drivers to publish events via channels that can be consumed by WebSocket servers like Socket.IO.,Backend Developer,Advanced,Laravel,normal
+"In Laravel, which method is used to cache a query result for 10 minutes?",remember(600),Backend Developer,Advanced,Laravel,code related
+What is the correct way to define a many-to-many relationship in an Eloquent model?,return $this->belongsToMany(Model::class);,Backend Developer,Advanced,Laravel,code related
+Which Artisan command is used to clear the application cache?,php artisan cache:clear,Backend Developer,Advanced,Laravel,code related
+Which queue driver is used in Laravel to process jobs synchronously?,sync,Backend Developer,Advanced,Laravel,code related
+Which Eloquent method is used to prevent the N+1 query problem when loading relationships?,with(),Backend Developer,Advanced,Laravel,code related
+Which Laravel command is used to optimize the autoloader for production?,composer install --optimize-autoloader --no-dev,Backend Developer,Advanced,Laravel,code related
+What is Node.js?,Node.js is a runtime environment that allows JavaScript to run on the server side using the V8 engine.,Backend Developer,Beginner,Node.js,normal
+What is the purpose of the package.json file?,"It defines project metadata, dependencies, scripts, and configurations.",Backend Developer,Beginner,Node.js,normal
+What is NPM?,"Node Package Manager, used to install and manage packages in Node.js projects.",Backend Developer,Beginner,Node.js,normal
+What are callbacks in Node.js?,Functions passed as arguments to be executed after an operation completes.,Backend Developer,Beginner,Node.js,normal
+What is the difference between synchronous and asynchronous code?,Synchronous blocks execution; asynchronous allows other operations to continue.,Backend Developer,Beginner,Node.js,normal
+What is the purpose of the require() function?,It imports modules into a Node.js file.,Backend Developer,Beginner,Node.js,normal
+How do you create a simple HTTP server in Node.js?,Using the built-in http module and createServer() method.,Backend Developer,Beginner,Node.js,normal
+What is the global object in Node.js?,"An object that provides global variables and functions like console, setTimeout.",Backend Developer,Beginner,Node.js,normal
+How do you handle file operations in Node.js?,Using the fs module with sync or async methods.,Backend Developer,Beginner,Node.js,normal
+What is the difference between app.use() and app.get()?,use() applies middleware; get() handles GET requests.,Backend Developer,Beginner,Node.js,normal
+What is the role of ESLint in Node.js projects?,It enforces code style and catches syntax errors.,Backend Developer,Beginner,Node.js,normal
+What is the role of the os module?,"Provides system-related utility methods like CPU info, memory, etc.",Backend Developer,Beginner,Node.js,normal
+What is the difference between synchronous and asynchronous file reads?,Sync blocks execution; async allows other operations to continue.,Backend Developer,Beginner,Node.js,normal
+"What is the purpose of req.params, req.query, and req.body?","They access route, query string, and body data respectively.",Backend Developer,Beginner,Node.js,normal
+What is the purpose of the http-status-codes package?,To use named constants for HTTP status codes.,Backend Developer,Beginner,Node.js,normal
+What is the role of the dotenv package?,Loads environment variables from a .env file into process.env.,Backend Developer,Beginner,Node.js,normal
+What is Express.js?,Express.js is a minimal and flexible Node.js web application framework used to build APIs and web apps.,Backend Developer,Beginner,Node.js,normal
+How do you install a package globally using NPM?,"Use the -g flag, e.g., npm install -g nodemon.",Backend Developer,Beginner,Node.js,normal
+What is nodemon?,Nodemon is a tool that automatically restarts a Node.js application when file changes are detected.,Backend Developer,Beginner,Node.js,normal
+How do you start a Node.js application?,Run node filename.js in the terminal.,Backend Developer,Beginner,Node.js,normal
+What is the difference between Node.js and a browser environment?,"Node.js executes JavaScript on the server side, while browsers execute JavaScript on the client side.",Backend Developer,Beginner,Node.js,normal
+Which Node.js module is required to work with the file system?,fs,Backend Developer,Beginner,Node.js,code related
+Which built-in module in Node.js is used to create an HTTP server?,http,Backend Developer,Beginner,Node.js,code related
+What command initializes a new Node.js project by creating a package.json file?,npm init,Backend Developer,Beginner,Node.js,code related
+Which global object in Node.js provides information about the current process?,process,Backend Developer,Beginner,Node.js,code related
+Which Node.js function is used to output messages to the console?,console.log(),Backend Developer,Beginner,Node.js,code related
+What keyword is used to export functions or variables from a Node.js module?,module.exports,Backend Developer,Beginner,Node.js,code related
+What is the event loop in Node.js?,It handles asynchronous operations by processing callbacks in a single-threaded loop.,Backend Developer,Intermediate,Node.js,normal
+How does Node.js handle concurrency if it's single-threaded?,"Through non-blocking I/O and the event loop, delegating tasks to the OS.",Backend Developer,Intermediate,Node.js,normal
+What is a Promise in Node.js?,An object representing the eventual completion or failure of an async operation.,Backend Developer,Intermediate,Node.js,normal
+What is async/await?,Syntactic sugar over Promises for writing cleaner asynchronous code.,Backend Developer,Intermediate,Node.js,normal
+What is the difference between require and import?,require is CommonJS; import is ES6 module syntax.,Backend Developer,Intermediate,Node.js,normal
+What is middleware in Express.js?,Functions that execute during the request-response cycle.,Backend Developer,Intermediate,Node.js,normal
+How do you handle errors in async/await?,Using try/catch blocks.,Backend Developer,Intermediate,Node.js,normal
+What is the purpose of the buffer class?,To handle binary data streams.,Backend Developer,Intermediate,Node.js,normal
+What is the difference between process.env and dotenv?,process.env accesses environment variables; dotenv loads them from a .env file.,Backend Developer,Intermediate,Node.js,normal
+What is the difference between __dirname and ./?,__dirname gives the absolute path; ./ is relative to the current file.,Backend Developer,Intermediate,Node.js,normal
+What is the purpose of streams in Node.js?,To handle large data efficiently by processing it in chunks.,Backend Developer,Intermediate,Node.js,normal
+What are the types of streams?,"Readable, Writable, Duplex, and Transform.",Backend Developer,Intermediate,Node.js,normal
+What is CORS and how do you enable it?,Cross-Origin Resource Sharing; use the cors middleware in Express.,Backend Developer,Intermediate,Node.js,normal
+How do you implement JWT authentication?,Generate tokens on login and verify them on protected routes.,Backend Developer,Intermediate,Node.js,normal
+What is the difference between PUT and PATCH in REST APIs?,PUT replaces the resource; PATCH updates part of it.,Backend Developer,Intermediate,Node.js,normal
+What is the purpose of the res.locals object in Express?,To pass data to views or middleware during the request lifecycle.,Backend Developer,Intermediate,Node.js,normal
+How do you handle 404 errors in Express?,Add a middleware at the end of the route stack to catch unmatched routes.,Backend Developer,Intermediate,Node.js,normal
+What is the purpose of helmet in Express?,It sets HTTP headers to secure the app.,Backend Developer,Intermediate,Node.js,normal
+How do you test a Node.js application?,"Using frameworks like Mocha, Jest, or Supertest.",Backend Developer,Intermediate,Node.js,normal
+What is the difference between unit and integration testing?,Unit tests isolate functions; integration tests check module interactions.,Backend Developer,Intermediate,Node.js,normal
+What is the purpose of the util.promisify() function?,Converts callback-based functions to return Promises.,Backend Developer,Intermediate,Node.js,normal
+How do you implement rate limiting in Express?,Use middleware like express-rate-limit.,Backend Developer,Intermediate,Node.js,normal
+What is middleware chaining in Express?,Multiple middleware functions executed in sequence using next().,Backend Developer,Intermediate,Node.js,normal
+What is the difference between middleware and route handlers?,Middleware can modify request/response; route handlers send responses.,Backend Developer,Intermediate,Node.js,normal
+What is the purpose of the debug module?,Provides namespaced logging for debugging.,Backend Developer,Intermediate,Node.js,normal
+Which Node.js class is used to handle binary data directly?,Buffer,Backend Developer,Intermediate,Node.js,code related
+Which method in fs is used to read a file asynchronously?,fs.readFile(),Backend Developer,Intermediate,Node.js,code related
+Which event is emitted by streams when there is no more data to consume?,end,Backend Developer,Intermediate,Node.js,code related
+Which Express.js method is used to define middleware for all HTTP methods?,app.use(),Backend Developer,Intermediate,Node.js,code related
+Which Node.js object is used to capture command line arguments?,process.argv,Backend Developer,Intermediate,Node.js,code related
+Which Node.js function is used to schedule execution of a callback immediately after I/O events?,setImmediate(),Backend Developer,Intermediate,Node.js,code related
+What is the difference between process.nextTick() and setImmediate()?,nextTick() runs before the next event loop; setImmediate() runs after I/O events.,Backend Developer,Advanced,Node.js,normal
+What is the role of the cluster module?,It allows Node.js to utilize multiple CPU cores by spawning worker processes.,Backend Developer,Advanced,Node.js,normal
+What is the difference between spawn and exec in child_process?,spawn streams output; exec buffers it in memory.,Backend Developer,Advanced,Node.js,normal
+How do you secure a Node.js application?,"Use HTTPS, validate input, sanitize data, and manage dependencies.",Backend Developer,Advanced,Node.js,normal
+What is the difference between synchronous and asynchronous exceptions?,Sync exceptions are caught immediately; async ones require callbacks or try/catch.,Backend Developer,Advanced,Node.js,normal
+What is the difference between memory leak and stack overflow?,Memory leak is unused memory not released; stack overflow is excessive recursion.,Backend Developer,Advanced,Node.js,normal
+What is the purpose of the crypto module?,To perform cryptographic operations like hashing and encryption.,Backend Developer,Advanced,Node.js,normal
+What is the difference between REST and GraphQL?,REST uses multiple endpoints; GraphQL uses a single flexible endpoint.,Backend Developer,Advanced,Node.js,normal
+How do you handle unhandled promise rejections?,Use .catch() or process.on('unhandledRejection').,Backend Developer,Advanced,Node.js,normal
+"What is the difference between process.nextTick(), setImmediate(), and setTimeout()?","nextTick() executes after the current operation, setImmediate() executes after I/O events, and setTimeout() executes after the given delay.",Backend Developer,Advanced,Node.js,normal
+How do worker threads differ from child processes in Node.js?,Worker threads share memory and run in the same process; child processes have separate memory and run independently.,Backend Developer,Advanced,Node.js,normal
+What is a Zero Downtime Deployment in Node.js?,A deployment strategy that ensures the application stays online by using techniques like load balancing and process managers (PM2).,Backend Developer,Advanced,Node.js,normal
+How does Node.js handle backpressure in streams?,Backpressure occurs when writable streams receive data faster than they can handle; it is managed using the drain event and pause/resume methods.,Backend Developer,Advanced,Node.js,normal
+What is the difference between vertical scaling and horizontal scaling in Node.js?,"Vertical scaling adds more resources (CPU/RAM) to one server, while horizontal scaling adds more servers (clustering or load balancing).",Backend Developer,Advanced,Node.js,normal
+How do you implement clustering in a Node.js application?,Using the cluster module to create worker processes that share the same server port.,Backend Developer,Advanced,Node.js,normal
+What is the role of libuv in Node.js?,"libuv is a multi-platform library that provides the event loop, asynchronous I/O, and thread pool for Node.js.",Backend Developer,Advanced,Node.js,normal
+How do you prevent event loop blocking in Node.js?,"By avoiding heavy synchronous tasks, using worker threads, or offloading CPU-intensive tasks to external services.",Backend Developer,Advanced,Node.js,normal
+Explain the concept of V8 snapshots.,V8 snapshots precompile JavaScript heap objects into a serialized format to speed up application startup.,Backend Developer,Advanced,Node.js,normal
+What is HTTP/2 and how can it be enabled in Node.js?,HTTP/2 is a faster version of HTTP that supports multiplexing and server push; it can be enabled using the built-in http2 module.,Backend Developer,Advanced,Node.js,normal
+How do you optimize performance in a high-traffic Node.js application?,"Use clustering, load balancing, caching, efficient database queries, and monitor with tools like PM2 or New Relic.",Backend Developer,Advanced,Node.js,normal
+Which Node.js module is commonly used to implement worker threads for parallelism?,worker_threads,Backend Developer,Advanced,Node.js,code related
+Which object in Node.js provides a way to stream data piece by piece?,Stream,Backend Developer,Advanced,Node.js,code related
+What method in Node.js is used to handle unhandled Promise rejections globally?,"process.on('unhandledRejection', callback)",Backend Developer,Advanced,Node.js,code related
+Which Node.js class is used to implement a custom readable stream?,Readable,Backend Developer,Advanced,Node.js,code related
+Which built-in Node.js module provides cryptographic functionalities like hashing?,crypto,Backend Developer,Advanced,Node.js,code related
+Which function in Node.js is used to create a child process that runs a shell command?,child_process.exec(),Backend Developer,Advanced,Node.js,code related
+What is Django and why is it used?,Django is a high-level Python web framework that enables rapid development of secure and maintainable websites.,Backend Developer,Beginner,Django,normal
+What is the MVT architecture in Django?,"Model-View-Template separates data, business logic, and presentation layers.",Backend Developer,Beginner,Django,normal
+How do you create a new Django project?,Using the command: django-admin startproject projectname,Backend Developer,Beginner,Django,normal
+What is a Django app?,A component of a Django project that performs a specific function.,Backend Developer,Beginner,Django,normal
+What is the difference between a project and an app in Django?,A project is the entire web application; an app is a modular part of it.,Backend Developer,Beginner,Django,normal
+How does Django handle routing?,Using URLconf in urls.py to map URLs to views.,Backend Developer,Beginner,Django,normal
+What is a view in Django?,A Python function or class that receives a request and returns a response.,Backend Developer,Beginner,Django,normal
+What is a model in Django?,A class that defines the structure of database tables.,Backend Developer,Beginner,Django,normal
+How do you define a model in Django?,By creating a class that inherits from models.Model.,Backend Developer,Beginner,Django,normal
+How do you perform migrations in Django?,Using makemigrations and migrate commands.,Backend Developer,Beginner,Django,normal
+What is the purpose of the admin interface?,To manage models and data through a web-based dashboard.,Backend Developer,Beginner,Django,normal
+How do you register a model in the admin site?,By importing the model and using admin.site.register(ModelName).,Backend Developer,Beginner,Django,normal
+What is a template in Django?,An HTML file with Django Template Language for dynamic content.,Backend Developer,Beginner,Django,normal
+What is context in Django templates?,A dictionary passed to templates containing dynamic data.,Backend Developer,Beginner,Django,normal
+What is the purpose of the settings.py file?,It contains configuration for the Django project.,Backend Developer,Beginner,Django,normal
+What is the purpose of manage.py in Django?,"It is a command-line utility for managing Django projects (e.g., runserver, migrate).",Backend Developer,Beginner,Django,normal
+How do you start the development server in Django?,By running python manage.py runserver.,Backend Developer,Beginner,Django,normal
+What is the default database used in Django?,SQLite is the default database configured in new projects.,Backend Developer,Beginner,Django,normal
+What is the role of INSTALLED_APPS in settings.py?,It lists all applications that are enabled in the project.,Backend Developer,Beginner,Django,normal
+What is the purpose of urls.py in Django?,It defines URL patterns that map requests to views.,Backend Developer,Beginner,Django,normal
+What is Django ORM?,An abstraction layer that allows interaction with the database using Python code.,Backend Developer,Intermediate,Django,normal
+What is a QuerySet?,"A collection of database queries that can be filtered, sliced, and chained.",Backend Developer,Intermediate,Django,normal
+What are Django forms?,Classes that handle form rendering and validation.,Backend Developer,Intermediate,Django,normal
+What is the difference between ModelForm and Form?,ModelForm is tied to a model; Form is manually defined.,Backend Developer,Intermediate,Django,normal
+How do you handle file uploads in Django?,Using FileField or ImageField in models and configuring MEDIA settings.,Backend Developer,Intermediate,Django,normal
+What is CSRF protection in Django?,A security feature that prevents cross-site request forgery attacks.,Backend Developer,Intermediate,Django,normal
+How do you enable CSRF protection?,By using {% csrf_token %} in templates and middleware.,Backend Developer,Intermediate,Django,normal
+What is middleware in Django?,A layer that processes requests and responses globally.,Backend Developer,Intermediate,Django,normal
+What is the difference between get() and filter() in QuerySets?,get() returns a single object; filter() returns a QuerySet.,Backend Developer,Intermediate,Django,normal
+How do you configure static files in Django?,By setting STATIC_URL and using collectstatic.,Backend Developer,Intermediate,Django,normal
+What is the difference between static and media files?,Static files are for CSS/JS; media files are user-uploaded content.,Backend Developer,Intermediate,Django,normal
+How do you use template inheritance?,Using {% extends %} and {% block %} tags.,Backend Developer,Intermediate,Django,normal
+What is Django REST Framework?,A toolkit for building Web APIs in Django.,Backend Developer,Intermediate,Django,normal
+How do you create a serializer in DRF?,By subclassing serializers.ModelSerializer and defining fields.,Backend Developer,Intermediate,Django,normal
+What is the difference between function-based and class-based views?,Function-based views are simple functions; class-based views use OOP for flexibility.,Backend Developer,Intermediate,Django,normal
+What is a generic view?,A reusable class-based view provided by Django for common patterns.,Backend Developer,Intermediate,Django,normal
+How do you implement pagination in Django?,Using Paginator class or DRF’s pagination classes.,Backend Developer,Intermediate,Django,normal
+What is the difference between @login_required and LoginRequiredMixin?,@login_required is for function views; LoginRequiredMixin is for class-based views.,Backend Developer,Intermediate,Django,normal
+How do you write unit tests in Django?,Using TestCase class and Django’s test client.,Backend Developer,Intermediate,Django,normal
+What is the purpose of the test client?,To simulate requests and test views without a browser.,Backend Developer,Intermediate,Django,normal
+What is the use of @property in models?,To define computed fields that act like attributes.,Backend Developer,Intermediate,Django,normal
+How do you handle 404 errors?,By using get_object_or_404 or defining custom error views.,Backend Developer,Intermediate,Django,normal
+What is the difference between HttpResponse and JsonResponse?,HttpResponse returns raw content; JsonResponse returns JSON data.,Backend Developer,Intermediate,Django,normal
+How do you manage environment variables?,Using os.environ or packages like python-decouple.,Backend Developer,Intermediate,Django,normal
+What is the difference between development and production settings?,"Production settings disable debug, use secure keys, and optimize performance.",Backend Developer,Intermediate,Django,normal
+How do you create custom middleware?,By defining a class with __call__ or process_view methods and adding it to MIDDLEWARE.,Backend Developer,Advanced,Django,normal
+How do you create a custom template tag?,By creating a templatetags module and registering functions with @register.simple_tag.,Backend Developer,Advanced,Django,normal
+What is the purpose of signals in Django?,To allow decoupled components to get notified when actions occur.,Backend Developer,Advanced,Django,normal
+How do you create a custom signal?,By defining a Signal object and connecting it to a receiver function.,Backend Developer,Advanced,Django,normal
+How do you optimize database queries?,"Using select_related, prefetch_related, and indexing.",Backend Developer,Advanced,Django,normal
+What is the difference between select_related and prefetch_related?,select_related uses JOINs; prefetch_related uses separate queries.,Backend Developer,Advanced,Django,normal
+How do you implement custom user models?,By subclassing AbstractBaseUser and configuring AUTH_USER_MODEL.,Backend Developer,Advanced,Django,normal
+How do you deploy a Django app?,Using WSGI servers like Gunicorn with Nginx and configuring settings for production.,Backend Developer,Advanced,Django,normal
+What is the role of WSGI in Django?,It acts as an interface between Django and web servers.,Backend Developer,Advanced,Django,normal
+What is the use of management commands?,To create custom CLI commands using BaseCommand.,Backend Developer,Advanced,Django,normal
+What is the difference between WSGI and ASGI in Django?,"WSGI supports synchronous applications, while ASGI supports both synchronous and asynchronous (real-time) applications.",Backend Developer,Advanced,Django,normal
+How do you implement caching in Django?,"By using cache frameworks like Memcached, Redis, or the built-in caching middleware.",Backend Developer,Advanced,Django,normal
+What are database transactions in Django?,"Transactions ensure atomicity of database operations, managed with atomic() context manager.",Backend Developer,Advanced,Django,normal
+How do you scale a Django application for high traffic?,"By using load balancers, caching, database replication, and async workers.",Backend Developer,Advanced,Django,normal
+What is the role of ASGI in Django Channels?,"ASGI enables WebSockets, background tasks, and real-time communication in Django.",Backend Developer,Advanced,Django,normal
+How do you secure sensitive information in Django projects?,"By using environment variables, secrets managers, and avoiding hardcoding credentials.",Backend Developer,Advanced,Django,normal
+What is schema migration in Django?,"Schema migration alters the database structure without losing existing data, managed by makemigrations/migrate.",Backend Developer,Advanced,Django,normal
+How do you integrate Celery with Django?,"By configuring Celery as a task queue for background jobs, often with Redis or RabbitMQ as a broker.",Backend Developer,Advanced,Django,normal
+What is sharding and how can it be applied in Django?,"Sharding splits a database into smaller parts to distribute load; in Django, it can be applied using database routers.",Backend Developer,Advanced,Django,normal
+How do you monitor a Django application in production?,"By using tools like Sentry, Prometheus, New Relic, or Django Debug Toolbar for error tracking and performance monitoring.",Backend Developer,Advanced,Django,normal
+How do you create a new model in Django?,By subclassing models.Model and defining fields.,Backend Developer,Beginner,Django,code related
+How do you create a view that returns JSON?,Use JsonResponse from django.http and return a dictionary.,Backend Developer,Beginner,Django,code related
+How do you create a URL pattern for a view?,"Add path('url/', view_function) in urls.py.",Backend Developer,Beginner,Django,code related
+How do you create a form using Django Form class?,Subclass forms.Form and define fields.,Backend Developer,Beginner,Django,code related
+How do you save an object to the database?,Call object.save() on a model instance.,Backend Developer,Beginner,Django,code related
+How do you filter objects in Django ORM?,Use Model.objects.filter(field=value).,Backend Developer,Beginner,Django,code related
+How do you create a custom manager?,Subclass models.Manager and define methods.,Backend Developer,Intermediate,Django,code related
+How do you create a class-based view?,Subclass View or other generic CBVs and implement get/post methods.,Backend Developer,Intermediate,Django,code related
+How do you override save() method in a model?,"Define a save() method in the model class and call super().save(*args, **kwargs).",Backend Developer,Intermediate,Django,code related
+How do you implement pagination in a ListView?,Use Paginator class or set paginate_by in a generic ListView.,Backend Developer,Intermediate,Django,code related
+How do you create a serializer in Django REST Framework?,Subclass serializers.ModelSerializer and define fields.,Backend Developer,Intermediate,Django,code related
+How do you implement custom validation in a ModelForm?,Override the clean_fieldname() or clean() method.,Backend Developer,Intermediate,Django,code related
+How do you implement custom database functions in Django ORM?,By creating a class inheriting from django.db.models.Func,Backend Developer,Advanced,Django,code related
+How do you create a custom management command?,Create a Python file in app/management/commands/ and implement the handle() method,Backend Developer,Advanced,Django,code related
+How do you use Django signals to execute code after a model is saved?,Connect a function to the post_save signal using @receiver or signal.connect(),Backend Developer,Advanced,Django,code related
+How do you optimize query performance for related objects?,Use select_related() for foreign keys and prefetch_related() for many-to-many relationships,Backend Developer,Advanced,Django,code related
+How do you implement a custom template filter?,Use @register.filter decorator in a templatetags module,Backend Developer,Advanced,Django,code related
+How do you create a custom database router?,"Define a class with db_for_read, db_for_write, allow_migrate methods and add it to DATABASE_ROUTERS in settings.py",Backend Developer,Advanced,Django,code related
+What is SQL and what is it used for?,SQL (Structured Query Language) is used to manage and manipulate relational databases.,SQL Engineer,Beginner,SQL,normal
+What are the different types of SQL commands?,"DDL, DML, DCL, and TCL.",SQL Engineer,Beginner,SQL,normal
+What is a primary key?,A column or set of columns that uniquely identifies each row in a table.,SQL Engineer,Beginner,SQL,normal
+What is a foreign key?,A column that creates a relationship between two tables.,SQL Engineer,Beginner,SQL,normal
+What is a JOIN in SQL?,A clause used to combine rows from two or more tables.,SQL Engineer,Beginner,SQL,normal
+What are the types of JOINs?,"INNER, LEFT, RIGHT, FULL OUTER.",SQL Engineer,Beginner,SQL,normal
+What is a constraint?,A rule enforced on data columns to ensure data integrity.,SQL Engineer,Beginner,SQL,normal
+What is the DEFAULT constraint?,Assigns a default value to a column when no value is specified.,SQL Engineer,Beginner,SQL,normal
+What is the UNIQUE constraint?,Ensures all values in a column are different.,SQL Engineer,Beginner,SQL,normal
+What is the difference between CHAR and VARCHAR?,CHAR is fixed-length; VARCHAR is variable-length.,SQL Engineer,Beginner,SQL,normal
+What is a NULL value?,A marker indicating that a data value does not exist.,SQL Engineer,Beginner,SQL,normal
+What is the IN operator?,Checks if a value exists in a list or subquery.,SQL Engineer,Beginner,SQL,normal
+What is the BETWEEN operator?,Filters values within a specified range.,SQL Engineer,Beginner,SQL,normal
+What is the LIKE operator?,Performs pattern matching using wildcards.,SQL Engineer,Beginner,SQL,normal
+What is the purpose of GROUP BY?,Groups rows that have the same values into summary rows.,SQL Engineer,Beginner,SQL,normal
+What is the LIMIT clause?,Restricts the number of rows returned by a query.,SQL Engineer,Beginner,SQL,normal
+What is the difference between COUNT(*) and COUNT(column)?,COUNT(*) counts all rows; COUNT(column) ignores NULLs.,SQL Engineer,Beginner,SQL,normal
+What is a subquery?,A query nested inside another query.,SQL Engineer,Beginner,SQL,normal
+What is a self join?,A join where a table is joined with itself.,SQL Engineer,Beginner,SQL,normal
+What is a CROSS JOIN?,Returns the Cartesian product of two tables.,SQL Engineer,Beginner,SQL,normal
+How do you handle NULLs in SQL?,"Using IS NULL, IS NOT NULL, COALESCE, or NULLIF.",SQL Engineer,Beginner,SQL,normal
+Write a query to select all users with age > 30.,SELECT * FROM Users WHERE age > 30;,SQL Engineer,Beginner,SQL,code related
+Write a query to find the total number of orders.,SELECT COUNT(*) FROM Orders;,SQL Engineer,Beginner,SQL,code related
+Write a query to insert a new record into the Employees table.,"INSERT INTO Employees (name, position) VALUES ('John Doe', 'Manager');",SQL Engineer,Beginner,SQL,code related
+Write a query to update the salary of an employee.,UPDATE Employees SET salary = 5000 WHERE id = 1;,SQL Engineer,Beginner,SQL,code related
+Write a query to delete records from a table.,DELETE FROM Employees WHERE id = 5;,SQL Engineer,Beginner,SQL,code related
+Write a query to order products by price descending.,SELECT * FROM Products ORDER BY price DESC;,SQL Engineer,Beginner,SQL,code related
+What is the difference between DELETE and TRUNCATE?,DELETE removes rows with conditions; TRUNCATE removes all rows and resets identity.,SQL Engineer,Intermediate,SQL,normal
+What is normalization?,The process of organizing data to reduce redundancy.,SQL Engineer,Intermediate,SQL,normal
+What is denormalization?,The process of combining tables to improve read performance.,SQL Engineer,Intermediate,SQL,normal
+What is a stored procedure?,A precompiled collection of SQL statements stored in the database.,SQL Engineer,Intermediate,SQL,normal
+What is a view?,A virtual table based on the result of a SELECT query.,SQL Engineer,Intermediate,SQL,normal
+What is a transaction?,A sequence of operations performed as a single logical unit of work.,SQL Engineer,Intermediate,SQL,normal
+What are ACID properties?,"Atomicity, Consistency, Isolation, Durability.",SQL Engineer,Intermediate,SQL,normal
+What is the difference between UNION and UNION ALL?,UNION removes duplicates; UNION ALL includes all rows.,SQL Engineer,Intermediate,SQL,normal
+How do you handle NULLs in SQL?,"Using IS NULL, IS NOT NULL, COALESCE, or NULLIF.",SQL Engineer,Intermediate,SQL,normal
+What is the COALESCE function?,Returns the first non-null value in a list.,SQL Engineer,Intermediate,SQL,normal
+What is the difference between HAVING and WHERE?,WHERE filters rows before grouping; HAVING filters after grouping.,SQL Engineer,Intermediate,SQL,normal
+What is the OFFSET clause?,Skips a specified number of rows before starting to return rows.,SQL Engineer,Intermediate,SQL,normal
+What is a self join?,A join where a table is joined with itself.,SQL Engineer,Intermediate,SQL,normal
+What is the EXISTS operator?,Checks for the existence of rows in a subquery.,SQL Engineer,Intermediate,SQL,normal
+What is the difference between DELETE and DROP?,DELETE removes rows; DROP removes the entire table.,SQL Engineer,Intermediate,SQL,normal
+What is a natural join?,A join that automatically matches columns with the same names.,SQL Engineer,Intermediate,SQL,normal
+What is the difference between logical and physical data independence?,Logical independence hides structure changes; physical hides storage changes.,SQL Engineer,Intermediate,SQL,normal
+Write a query to join Customers and Orders tables.,"SELECT Customers.name, Orders.amount FROM Customers JOIN Orders ON Customers.id = Orders.customer_id;",SQL Engineer,Intermediate,SQL,code related
+Write a query to create a new view for active users.,CREATE VIEW ActiveUsers AS SELECT * FROM Users WHERE status='active';,SQL Engineer,Intermediate,SQL,code related
+Write a query to start a transaction and update two tables.,BEGIN TRANSACTION; UPDATE Accounts SET balance=balance-100 WHERE id=1; UPDATE Accounts SET balance=balance+100 WHERE id=2; COMMIT;,SQL Engineer,Intermediate,SQL,code related
+Write a query using GROUP BY to get total sales per product.,"SELECT product_id, SUM(amount) FROM Sales GROUP BY product_id;",SQL Engineer,Intermediate,SQL,code related
+Write a query to create a stored procedure that returns all users.,CREATE PROCEDURE GetAllUsers AS BEGIN SELECT * FROM Users END;,SQL Engineer,Intermediate,SQL,code related
+Write a query to use COALESCE to handle NULL values.,"SELECT name, COALESCE(phone, 'N/A') FROM Customers;",SQL Engineer,Intermediate,SQL,code related
+What is a correlated subquery?,A subquery that references columns from the outer query.,SQL Engineer,Advanced,SQL,normal
+What is an index?,A database object that improves the speed of data retrieval.,SQL Engineer,Advanced,SQL,normal
+What is a clustered index?,An index that determines the physical order of data in a table.,SQL Engineer,Advanced,SQL,normal
+What is a non-clustered index?,An index that stores pointers to the actual data rows.,SQL Engineer,Advanced,SQL,normal
+What is a trigger?,A procedure that automatically executes in response to certain events.,SQL Engineer,Advanced,SQL,normal
+What is the difference between RANK() and DENSE_RANK()?,RANK() skips ranks on ties; DENSE_RANK() does not.,SQL Engineer,Advanced,SQL,normal
+What is a window function?,Performs calculations across a set of rows related to the current row.,SQL Engineer,Advanced,SQL,normal
+What is a materialized view?,A view that stores the result set physically.,SQL Engineer,Advanced,SQL,normal
+What is a CTE (Common Table Expression)?,A temporary result set defined within a query.,SQL Engineer,Advanced,SQL,normal
+What is the SAVEPOINT command?,Sets a point within a transaction to which you can roll back.,SQL Engineer,Advanced,SQL,normal
+What is a surrogate key?,A system-generated unique identifier for a record.,SQL Engineer,Advanced,SQL,normal
+What is a recursive query in SQL?,A query that refers to itself to retrieve hierarchical data.,SQL Engineer,Advanced,SQL,normal
+What is a pivot table in SQL?,A way to transform rows into columns to summarize data.,SQL Engineer,Advanced,SQL,normal
+What is query optimization?,"The process of improving query performance using indexes, execution plans, and efficient SQL.",SQL Engineer,Advanced,SQL,normal
+What is a deadlock in SQL?,A situation where two or more transactions prevent each other from proceeding.,SQL Engineer,Advanced,SQL,normal
+What is a recursive CTE?,A Common Table Expression that calls itself to produce hierarchical results.,SQL Engineer,Advanced,SQL,normal
+What is a bitmap index?,An index type that uses bitmaps to efficiently answer queries on low-cardinality columns.,SQL Engineer,Advanced,SQL,normal
+What is table partitioning?,Splitting a table into smaller pieces to improve performance and manageability.,SQL Engineer,Advanced,SQL,normal
+What is a query execution plan?,A roadmap generated by the database to show how a query will be executed.,SQL Engineer,Advanced,SQL,normal
+What is a database deadlock resolution strategy?,"Techniques like transaction timeout, lock ordering, or deadlock detection to handle deadlocks.",SQL Engineer,Advanced,SQL,normal
+How do you create a stored procedure in SQL?,"Use CREATE PROCEDURE proc_name AS BEGIN SQL_statements END;, e.g., CREATE PROCEDURE GetUsers AS BEGIN SELECT * FROM Users END;",SQL Engineer,Advanced,SQL,code related
+How do you create and use triggers?,Use CREATE TRIGGER trigger_name BEFORE/AFTER INSERT/UPDATE/DELETE ON table_name FOR EACH ROW BEGIN SQL_statements END;,SQL Engineer,Advanced,SQL,code related
+How do you perform a recursive query?,"Use WITH RECURSIVE, e.g., WITH RECURSIVE cte AS (SELECT ... UNION ALL SELECT ... FROM cte ...) SELECT * FROM cte;",SQL Engineer,Advanced,SQL,code related
+How do you optimize a complex query?,"Use EXPLAIN to analyze query plan, add indexes, and rewrite joins/subqueries efficiently.",SQL Engineer,Advanced,SQL,code related
+How do you implement transactions with rollback?,Use BEGIN TRANSACTION; SQL_statements; COMMIT; or ROLLBACK; in case of error.,SQL Engineer,Advanced,SQL,code related
+How do you pivot data in SQL?,"Use CASE or PIVOT functions, e.g., SELECT department, SUM(CASE WHEN month='Jan' THEN sales ELSE 0 END) AS JanSales FROM table GROUP BY department;",SQL Engineer,Advanced,SQL,code related
+What is Flutter?,"Flutter is an open-source UI toolkit by Google for building natively compiled applications for mobile, web, and desktop from a single codebase.",Mobile Developer,Beginner,Flutter,normal
+What language does Flutter use?,"Flutter uses Dart, a client-optimized language developed by Google.",Mobile Developer,Beginner,Flutter,normal
+What is a widget in Flutter?,Widgets are the basic building blocks of a Flutter app’s UI.,Mobile Developer,Beginner,Flutter,normal
+What is the difference between StatelessWidget and StatefulWidget?,StatelessWidget has immutable state; StatefulWidget can change state during runtime.,Mobile Developer,Beginner,Flutter,normal
+What is the purpose of the build() method?,It describes how to display the widget in the UI.,Mobile Developer,Beginner,Flutter,normal
+What is hot reload in Flutter?,Hot reload allows developers to inject updated source code into the running app without restarting it.,Mobile Developer,Beginner,Flutter,normal
+What is the pubspec.yaml file?,"It manages the app’s dependencies, assets, and metadata.",Mobile Developer,Beginner,Flutter,normal
+What is the difference between main() and runApp()?,main() is the entry point; runApp() inflates the widget and attaches it to the screen.,Mobile Developer,Beginner,Flutter,normal
+What is a MaterialApp?,A convenience widget that wraps several widgets commonly required for material design applications.,Mobile Developer,Beginner,Flutter,normal
+What is a Scaffold widget?,It provides a basic visual layout structure for material design apps.,Mobile Developer,Beginner,Flutter,normal
+What is the difference between SizedBox and Container?,SizedBox is for fixed size; Container is more flexible with styling and layout.,Mobile Developer,Beginner,Flutter,normal
+What is the difference between hot reload and hot restart?,Hot reload preserves state; hot restart resets the app state.,Mobile Developer,Beginner,Flutter,normal
+What is the use of the async keyword?,"It marks a function as asynchronous, allowing use of await.",Mobile Developer,Beginner,Flutter,normal
+What is the use of the debugPrint() function?,It prints logs to the console with a character limit.,Mobile Developer,Beginner,Flutter,normal
+What is the use of the SafeArea widget?,It avoids system UI intrusions like notches and status bars.,Mobile Developer,Beginner,Flutter,normal
+What is the difference between Padding and Margin?,Padding adds space inside a widget; Margin adds space outside a widget.,Mobile Developer,Beginner,Flutter,normal
+What is the difference between Icon and Image widgets?,"Icon displays Material icons or custom icons; Image displays images from assets, network, or memory.",Mobile Developer,Beginner,Flutter,normal
+What is the use of TextField widget?,It allows user input in a form of editable text.,Mobile Developer,Beginner,Flutter,normal
+What is the difference between Row and Column?,Row arranges children horizontally; Column arranges children vertically.,Mobile Developer,Beginner,Flutter,normal
+What is the difference between ElevatedButton and TextButton?,ElevatedButton has background and elevation; TextButton is flat with no background.,Mobile Developer,Beginner,Flutter,normal
+How do you create a simple Flutter app?,Use flutter create project_name and run the app with flutter run.,Mobile Developer,Beginner,Flutter,code related
+How do you add an image asset to a Flutter app?,Add the image path in pubspec.yaml under assets and use Image.asset() in widgets.,Mobile Developer,Beginner,Flutter,code related
+How do you handle button presses in Flutter?,Use onPressed property in Button widgets to define callback functions.,Mobile Developer,Beginner,Flutter,code related
+How do you navigate between screens in Flutter?,Use Navigator.push() and Navigator.pop() methods.,Mobile Developer,Beginner,Flutter,code related
+How do you create a custom StatelessWidget?,"Extend StatelessWidget, override the build() method, and return a widget tree.",Mobile Developer,Beginner,Flutter,code related
+How do you use TextField to get user input?,Assign a TextEditingController and access its text property.,Mobile Developer,Beginner,Flutter,code related
+What is setState() used for?,It notifies the framework that the internal state of the object has changed.,Mobile Developer,Intermediate,Flutter,normal
+What is the Navigator widget?,It manages a stack of route objects and allows navigation between screens.,Mobile Developer,Intermediate,Flutter,normal
+What is a Future in Dart?,A Future represents a potential value or error that will be available at some time in the future.,Mobile Developer,Intermediate,Flutter,normal
+What is async/await in Dart?,They are used to handle asynchronous operations in a readable way.,Mobile Developer,Intermediate,Flutter,normal
+What is a Stream in Dart?,A Stream provides a sequence of asynchronous data events.,Mobile Developer,Intermediate,Flutter,normal
+What is the difference between FutureBuilder and StreamBuilder?,FutureBuilder handles a single async result; StreamBuilder handles a stream of results.,Mobile Developer,Intermediate,Flutter,normal
+What is the Provider package?,A state management solution that uses InheritedWidgets under the hood.,Mobile Developer,Intermediate,Flutter,normal
+What is the use of keys in Flutter?,Keys preserve state when widgets move in the widget tree.,Mobile Developer,Intermediate,Flutter,normal
+What is the buildContext?,It represents the location of a widget in the widget tree.,Mobile Developer,Intermediate,Flutter,normal
+What is the difference between MediaQuery and LayoutBuilder?,MediaQuery gives screen dimensions; LayoutBuilder gives constraints of the parent.,Mobile Developer,Intermediate,Flutter,normal
+What is the purpose of the initState() method?,It initializes state before the widget is built.,Mobile Developer,Intermediate,Flutter,normal
+What is the dispose() method used for?,It is used to clean up resources like controllers when the widget is removed.,Mobile Developer,Intermediate,Flutter,normal
+What is the difference between Expanded and Flexible?,Expanded forces a child to fill available space; Flexible allows it to take only needed space.,Mobile Developer,Intermediate,Flutter,normal
+What is the difference between Column and ListView?,Column is static; ListView is scrollable and optimized for large lists.,Mobile Developer,Intermediate,Flutter,normal
+What is the GestureDetector widget?,"It detects gestures like taps, swipes, and drags.",Mobile Developer,Intermediate,Flutter,normal
+What is the difference between Navigator.push and Navigator.pushReplacement?,push adds a new route; pushReplacement replaces the current route.,Mobile Developer,Intermediate,Flutter,normal
+What is the use of asyncSnapshot in FutureBuilder?,It holds the current state of the asynchronous computation.,Mobile Developer,Intermediate,Flutter,normal
+What is the difference between const and final in Dart?,const is compile-time constant; final is runtime constant.,Mobile Developer,Intermediate,Flutter,normal
+What is the Flutter Inspector?,A tool for visualizing and debugging widget trees.,Mobile Developer,Intermediate,Flutter,normal
+What is the difference between ThemeData and TextStyle?,ThemeData defines overall app theme; TextStyle defines text-specific styling.,Mobile Developer,Intermediate,Flutter,normal
+What is the use of the ClipRRect widget?,It clips its child using a rounded rectangle.,Mobile Developer,Intermediate,Flutter,normal
+What is the purpose of the showDialog function?,It displays a modal dialog above the current content.,Mobile Developer,Intermediate,Flutter,normal
+What is the difference between mainAxisAlignment and crossAxisAlignment?,They control alignment along the main and cross axes in Flex widgets.,Mobile Developer,Intermediate,Flutter,normal
+What is the difference between pushNamed and push?,pushNamed uses route names; push uses a MaterialPageRoute.,Mobile Developer,Intermediate,Flutter,normal
+What is the use of the WillPopScope widget?,It intercepts the back button press to allow custom behavior.,Mobile Developer,Intermediate,Flutter,normal
+What is the use of the showModalBottomSheet function?,It displays a modal bottom sheet from the bottom of the screen.,Mobile Developer,Intermediate,Flutter,normal
+What is the use of the AnimatedContainer widget?,"It animates changes to its properties like size, color, etc.",Mobile Developer,Intermediate,Flutter,normal
+What is the use of the PageView widget?,It allows swiping between pages horizontally or vertically.,Mobile Developer,Intermediate,Flutter,normal
+How do you manage state with setState() in a counter app?,Use setState() to update the counter variable and rebuild the widget.,Mobile Developer,Intermediate,Flutter,code related
+How do you pass data between two screens?,Use Navigator.push() with arguments or named routes with parameters.,Mobile Developer,Intermediate,Flutter,code related
+How do you implement a basic FutureBuilder?,Wrap a widget with FutureBuilder and provide a future and builder function.,Mobile Developer,Intermediate,Flutter,code related
+How do you implement a StreamBuilder?,Wrap a widget with StreamBuilder and provide a stream and builder function.,Mobile Developer,Intermediate,Flutter,code related
+How do you create a custom StatefulWidget?,"Extend StatefulWidget, override createState(), and implement the build() method in the state class.",Mobile Developer,Intermediate,Flutter,code related
+How do you use TextEditingController to get user input in a form?,Assign TextEditingController to TextField and read text property when needed.,Mobile Developer,Intermediate,Flutter,code related
+What is the Bloc pattern?,A design pattern that separates business logic from UI using streams and sinks.,Mobile Developer,Advanced,Flutter,normal
+What is the difference between Bloc and Provider?,Bloc uses streams and events; Provider is simpler and uses ChangeNotifier.,Mobile Developer,Advanced,Flutter,normal
+What is the difference between GlobalKey and LocalKey?,GlobalKey can access widgets across the tree; LocalKey is unique only within its parent.,Mobile Developer,Advanced,Flutter,normal
+What is a custom painter?,A class that allows drawing directly on the canvas for custom graphics.,Mobile Developer,Advanced,Flutter,normal
+What is the use of the AnimatedBuilder widget?,It rebuilds only parts of the widget tree when an animation changes.,Mobile Developer,Advanced,Flutter,normal
+What is the use of the TickerProviderStateMixin?,It provides a Ticker for animations in StatefulWidgets.,Mobile Developer,Advanced,Flutter,normal
+What is a CustomScrollView?,A scrollable widget that allows combining multiple slivers for complex scrolling effects.,Mobile Developer,Advanced,Flutter,normal
+What is the difference between Hero and PageTransition animations?,Hero provides shared element transitions; PageTransition handles route-level animations.,Mobile Developer,Advanced,Flutter,normal
+What is the difference between RenderBox and RenderObject?,RenderBox is a concrete implementation of RenderObject for box layout; RenderObject is an abstract base class.,Mobile Developer,Advanced,Flutter,normal
+What is a Layer in Flutter?,A Layer represents a composited piece of the UI for efficient painting and transformations.,Mobile Developer,Advanced,Flutter,normal
+What is the difference between WidgetsBinding and BuildContext?,WidgetsBinding is the glue between the framework and engine; BuildContext represents a widget's location in the widget tree.,Mobile Developer,Advanced,Flutter,normal
+What is the difference between Listenable and ChangeNotifier?,Listenable is a base class for objects that can be listened to; ChangeNotifier is a concrete implementation for state management.,Mobile Developer,Advanced,Flutter,normal
+What is the difference between RenderObjectElement and StatefulElement?,RenderObjectElement links widgets to RenderObjects; StatefulElement manages stateful widgets and their lifecycle.,Mobile Developer,Advanced,Flutter,normal
+What is the use of the Hero widget?,It creates shared element transitions between routes.,Mobile Developer,Advanced,Flutter,normal
+What is the difference between InheritedWidget and InheritedModel?,InheritedWidget propagates changes to all dependents; InheritedModel allows selective updates based on aspects.,Mobile Developer,Advanced,Flutter,normal
+What is the difference between AnimatedWidget and AnimatedBuilder?,AnimatedWidget rebuilds itself on animation changes; AnimatedBuilder allows rebuilding only parts of the widget tree.,Mobile Developer,Advanced,Flutter,normal
+What is the difference between RenderObjectWidget and regular Widgets?,"RenderObjectWidget directly interacts with the rendering layer, providing fine-grained control over layout and painting.",Mobile Developer,Advanced,Flutter,normal
+"What is the difference between Ticker, AnimationController, and Animation?","Ticker provides a clock, AnimationController manages the animation timeline, and Animation represents interpolated values.",Mobile Developer,Advanced,Flutter,normal
+What is the difference between SliverList and ListView?,SliverList is a lower-level scrollable list for custom scroll effects; ListView is a high-level widget using Slivers internally.,Mobile Developer,Advanced,Flutter,normal
+How do you implement state management using Provider?,Wrap your widget tree with ChangeNotifierProvider and use context.watch<MyModel>() or context.read<MyModel>() to access state.,Mobile Developer,Advanced,Flutter,code related
+How do you create a custom animation in Flutter?,"Use AnimationController, Tween, and AnimatedBuilder to define and control the animation.",Mobile Developer,Advanced,Flutter,code related
+How do you implement a complex list with infinite scrolling?,Use ListView.builder with a scroll controller and detect when reaching the end to fetch more data.,Mobile Developer,Advanced,Flutter,code related
+How do you integrate platform-specific code with MethodChannel?,Create a MethodChannel in Dart and implement corresponding native code in Android/iOS to communicate with Flutter.,Mobile Developer,Advanced,Flutter,code related
+How do you optimize Flutter app performance for large widgets?,"Use const widgets, avoid rebuilding unnecessarily, implement ListView.builder for lists, and profile with DevTools.",Mobile Developer,Advanced,Flutter,code related
+How do you implement dependency injection using get_it?,Register your services using GetIt.instance.registerSingleton() or registerLazySingleton() and retrieve them using GetIt.instance.get<Service>().,Mobile Developer,Advanced,Flutter,code related
+What is React?,React is a JavaScript library for building user interfaces using a component-based architecture.,Frontend Developer,Beginner,React,normal
+What is JSX?,JSX is a syntax extension that allows writing HTML-like code inside JavaScript.,Frontend Developer,Beginner,React,normal
+What is the virtual DOM?,A lightweight copy of the real DOM that React uses to optimize rendering.,Frontend Developer,Beginner,React,normal
+What are components in React?,"Reusable, independent pieces of UI that can be functional or class-based.",Frontend Developer,Beginner,React,normal
+What is the difference between props and state?,Props are read-only and passed from parent; state is local and mutable.,Frontend Developer,Beginner,React,normal
+What is a functional component?,A component defined as a JavaScript function that returns JSX.,Frontend Developer,Beginner,React,normal
+What is a class component?,A component defined using ES6 classes that can manage state and lifecycle methods.,Frontend Developer,Beginner,React,normal
+What is the purpose of the key prop?,"To help React identify which items have changed, added, or removed.",Frontend Developer,Beginner,React,normal
+What is the difference between stateful and stateless components?,Stateful components manage state; stateless do not.,Frontend Developer,Beginner,React,normal
+What is ReactDOM?,"A package that provides DOM-specific methods for React, like rendering components into the DOM.",Frontend Developer,Beginner,React,normal
+What is the purpose of render() in React?,It outputs React elements into the DOM.,Frontend Developer,Beginner,React,normal
+What are props in React?,"Props are inputs to components passed from a parent component, read-only.",Frontend Developer,Beginner,React,normal
+How do you create a new React app?,By using the Create React App CLI: npx create-react-app app-name.,Frontend Developer,Beginner,React,normal
+What is a React fragment?,A way to group multiple elements without adding extra nodes to the DOM.,Frontend Developer,Beginner,React,normal
+What is the difference between React and ReactDOM?,React is for creating components; ReactDOM is for rendering them in the browser.,Frontend Developer,Beginner,React,normal
+What is the purpose of the key prop in lists?,"To help React identify which items have changed, added, or removed when rendering lists.",Frontend Developer,Beginner,React,normal
+What is a simple example of a React component?,"A function returning JSX, e.g., const MyComponent = () => <div>Hello</div>.",Frontend Developer,Beginner,React,normal
+How do you include a JavaScript expression inside JSX?,"By using curly braces {}, e.g., <h1>{title}</h1>.",Frontend Developer,Beginner,React,normal
+Can you return multiple elements from a component?,"Yes, by wrapping them in a parent element or a React fragment.",Frontend Developer,Beginner,React,normal
+What is the difference between HTML and JSX?,JSX allows embedding JavaScript expressions and must use className instead of class.,Frontend Developer,Beginner,React,normal
+How do you create a functional component that accepts props?,Define a function with a props parameter and use it inside JSX.,Frontend Developer,Beginner,React,code related
+How do you handle a button click in React?,"Use the onClick prop with a function handler, e.g., <button onClick={handleClick}>Click</button>.",Frontend Developer,Beginner,React,code related
+How do you render a list of items dynamically in JSX?,Use Array.map() to iterate and return JSX elements with a key prop.,Frontend Developer,Beginner,React,code related
+How do you conditionally render a component?,"Use a ternary operator or logical && in JSX, e.g., {isVisible && <Component />}.",Frontend Developer,Beginner,React,code related
+How do you pass data from parent to child component?,"Use props, e.g., <ChildComponent data={parentData} />.",Frontend Developer,Beginner,React,code related
+How do you use a controlled input field in React?,Set the input value to a state variable and update it on onChange event.,Frontend Developer,Beginner,React,code related
+What is useState?,A React Hook that allows functional components to manage state.,Frontend Developer,Intermediate,React,normal
+What is useEffect?,A Hook that performs side effects in functional components.,Frontend Developer,Intermediate,React,normal
+What is the difference between useEffect and componentDidMount?,useEffect runs after render in functional components; componentDidMount is for class components.,Frontend Developer,Intermediate,React,normal
+What is lifting state up?,Moving state to a common ancestor to share it between components.,Frontend Developer,Intermediate,React,normal
+What is React Router?,A library for handling routing in React applications.,Frontend Developer,Intermediate,React,normal
+What is the difference between BrowserRouter and HashRouter?,BrowserRouter uses HTML5 history API; HashRouter uses URL hash.,Frontend Developer,Intermediate,React,normal
+What is a controlled component?,A form element whose value is controlled by React state.,Frontend Developer,Intermediate,React,normal
+What is context in React?,A way to pass data through the component tree without props.,Frontend Developer,Intermediate,React,normal
+What is useContext?,A Hook that allows access to context values in functional components.,Frontend Developer,Intermediate,React,normal
+What is useRef?,A Hook that returns a mutable ref object for accessing DOM elements or persisting values.,Frontend Developer,Intermediate,React,normal
+What is the difference between keys and refs?,Keys help React identify elements; refs provide access to DOM nodes or components.,Frontend Developer,Intermediate,React,normal
+What is prop drilling?,Passing props through multiple levels of components unnecessarily.,Frontend Developer,Intermediate,React,normal
+What is the solution to prop drilling?,Using context or state management libraries like Redux.,Frontend Developer,Intermediate,React,normal
+What is lazy loading in React?,Loading components only when needed to improve performance.,Frontend Developer,Intermediate,React,normal
+What is React.Suspense?,A component that waits for some code to load and displays a fallback UI.,Frontend Developer,Intermediate,React,normal
+What is the purpose of React.StrictMode?,It helps identify potential problems in an application during development.,Frontend Developer,Intermediate,React,normal
+What is the difference between React and Angular?,React is a library focused on UI; Angular is a full-fledged framework.,Frontend Developer,Intermediate,React,normal
+What is the role of Babel in React?,It transpiles JSX and ES6+ code into browser-compatible JavaScript.,Frontend Developer,Intermediate,React,normal
+What is the role of Webpack in React?,It bundles JavaScript files and assets for deployment.,Frontend Developer,Intermediate,React,normal
+What is Jest?,A JavaScript testing framework commonly used with React.,Frontend Developer,Intermediate,React,normal
+What is Enzyme?,"A testing utility for React that allows shallow, mount, and static rendering.",Frontend Developer,Intermediate,React,normal
+What is the role of snapshot testing?,It captures the rendered output and compares it to detect UI changes.,Frontend Developer,Intermediate,React,normal
+How do you use useState to manage multiple state variables?,Call useState multiple times for different pieces of state or use an object for grouped state.,Frontend Developer,Intermediate,React,code related
+How do you fetch data inside a functional component?,Use useEffect to trigger fetch on mount and store data in state.,Frontend Developer,Intermediate,React,code related
+How do you use useRef to focus an input field?,Create a ref with useRef() and attach it to input; call ref.current.focus().,Frontend Developer,Intermediate,React,code related
+How do you implement a custom hook?,Define a function starting with 'use' that uses other hooks internally and returns reusable logic.,Frontend Developer,Intermediate,React,code related
+How do you handle dynamic routes with React Router?,"Use route parameters in the path, e.g., /user/:id, and access with useParams().",Frontend Developer,Intermediate,React,code related
+How do you implement context API for global state?,"Create a Context, wrap components with Provider, and consume with useContext.",Frontend Developer,Intermediate,React,code related
+What is a higher-order component (HOC)?,A function that takes a component and returns a new component.,Frontend Developer,Advanced,React,normal
+What is memoization in React?,Caching the result of a function to avoid unnecessary recalculations.,Frontend Developer,Advanced,React,normal
+What is React.memo?,A higher-order component that prevents re-rendering if props haven't changed.,Frontend Developer,Advanced,React,normal
+What is reconciliation in React?,The process of comparing virtual DOM trees to update the real DOM efficiently.,Frontend Developer,Advanced,React,normal
+What is the useCallback Hook?,It returns a memoized version of a callback function.,Frontend Developer,Advanced,React,normal
+What is the useMemo Hook?,It returns a memoized value to avoid expensive calculations on every render.,Frontend Developer,Advanced,React,normal
+What is Redux?,A state management library for predictable state updates.,Frontend Developer,Advanced,React,normal
+What are actions in Redux?,Plain JavaScript objects that describe what happened.,Frontend Developer,Advanced,React,normal
+What is a reducer in Redux?,A function that determines how the state changes in response to actions.,Frontend Developer,Advanced,React,normal
+What is the Redux store?,A centralized place to hold the application state.,Frontend Developer,Advanced,React,normal
+What is the difference between Redux and Context API?,Redux is more powerful and scalable; Context is simpler for small apps.,Frontend Developer,Advanced,React,normal
+What is server-side rendering (SSR)?,Rendering React components on the server and sending HTML to the client.,Frontend Developer,Advanced,React,normal
+What is hydration in React?,Attaching event listeners to server-rendered HTML on the client.,Frontend Developer,Advanced,React,normal
+What is error boundary?,A component that catches JavaScript errors in its child component tree.,Frontend Developer,Advanced,React,normal
+What is the difference between useLayoutEffect and useEffect?,useLayoutEffect runs synchronously after DOM mutations; useEffect runs asynchronously.,Frontend Developer,Advanced,React,normal
+What is code splitting?,Breaking code into smaller chunks to load only what’s needed.,Frontend Developer,Advanced,React,normal
+What is tree shaking?,Removing unused code during the build process to reduce bundle size.,Frontend Developer,Advanced,React,normal
+What is the difference between shallow and deep rendering in testing?,Shallow renders only the component; deep renders child components too.,Frontend Developer,Advanced,React,normal
+What is the difference between mounting and rendering in testing?,Mounting renders full DOM; rendering may be shallow or static.,Frontend Developer,Advanced,React,normal
+How do you implement React.lazy with Suspense for code splitting?,Wrap a lazy-loaded component with <Suspense fallback={}> to dynamically load it.,Frontend Developer,Advanced,React,code related
+How do you create a custom hook for form handling?,"Define a function starting with 'use' that manages input states, validations, and returns handlers.",Frontend Developer,Advanced,React,code related
+How do you optimize performance for large lists in React?,Use windowing libraries like react-window or react-virtualized to render only visible items.,Frontend Developer,Advanced,React,code related
+How do you implement server-side rendering (SSR) with React?,Use frameworks like Next.js to render components on the server and hydrate on the client.,Frontend Developer,Advanced,React,code related
+How do you prevent unnecessary re-renders with memoization?,"Use React.memo, useMemo, or useCallback to memoize components, values, and functions.",Frontend Developer,Advanced,React,code related
+How do you manage complex side effects in React applications?,"Use useEffect with dependency arrays, or side effect libraries like Redux-Saga, React Query, or custom middleware.",Frontend Developer,Advanced,React,code related
+What is Vue.js?,Vue.js is a progressive JavaScript framework used to build user interfaces and single-page applications.,Frontend Developer,Beginner,Vue.js,normal
+What does 'progressive framework' mean in Vue.js?,"It means Vue can be adopted incrementally, starting from simple views to full-featured SPAs.",Frontend Developer,Beginner,Vue.js,normal
+What is the virtual DOM in Vue.js?,A lightweight JavaScript representation of the real DOM used for efficient rendering.,Frontend Developer,Beginner,Vue.js,normal
+What are directives in Vue.js?,Special tokens in the markup that tell Vue to do something to a DOM element.,Frontend Developer,Beginner,Vue.js,normal
+What is the v-bind directive used for?,It binds an attribute to an expression.,Frontend Developer,Beginner,Vue.js,normal
+What is the v-model directive?,It creates two-way data binding on form inputs.,Frontend Developer,Beginner,Vue.js,normal
+What are components in Vue.js?,"Reusable instances with their own name, template, logic, and style.",Frontend Developer,Beginner,Vue.js,normal
+How do you pass data to a child component?,Using props.,Frontend Developer,Beginner,Vue.js,normal
+What is the difference between v-on and @?,They are equivalent; @ is shorthand for v-on.,Frontend Developer,Beginner,Vue.js,normal
+What is the purpose of the 'v-text' directive?,It updates the text content of an element.,Frontend Developer,Beginner,Vue.js,normal
+What is the purpose of the 'v-html' directive?,It updates the inner HTML of an element.,Frontend Developer,Beginner,Vue.js,normal
+How do you bind a class dynamically in Vue.js?,Using v-bind:class or the shorthand :class.,Frontend Developer,Beginner,Vue.js,normal
+How do you bind a style dynamically in Vue.js?,Using v-bind:style or the shorthand :style.,Frontend Developer,Beginner,Vue.js,normal
+What is the difference between v-once and v-pre?,v-once renders an element once; v-pre skips compilation.,Frontend Developer,Beginner,Vue.js,normal
+What is the shorthand for v-bind in Vue.js?,The shorthand is ':' (colon).,Frontend Developer,Beginner,Vue.js,normal
+What is the shorthand for v-on in Vue.js?,The shorthand is '@' (at symbol).,Frontend Developer,Beginner,Vue.js,normal
+How do you conditionally apply a class in Vue.js?,"Using object syntax with v-bind:class, e.g., :class='{ active: isActive }'.",Frontend Developer,Beginner,Vue.js,normal
+What is the purpose of the v-for directive?,To render a list of items by iterating over an array or object.,Frontend Developer,Beginner,Vue.js,normal
+How do you handle events in Vue.js?,"Using v-on or @ followed by the event name, e.g., @click='methodName'.",Frontend Developer,Beginner,Vue.js,normal
+How do you bind input fields to data in Vue.js?,Using the v-model directive for two-way data binding.,Frontend Developer,Beginner,Vue.js,normal
+How do you create a simple Vue component using the Options API?,"Vue.component('my-component', { template: '<div>Hello</div>' });",Frontend Developer,Beginner,Vue.js,code related
+How do you use v-on to handle a click event in Vue?,<button v-on:click='handleClick'>Click</button>,Frontend Developer,Beginner,Vue.js,code related
+How do you use v-model for two-way binding with an input?,<input v-model='message'>,Frontend Developer,Beginner,Vue.js,code related
+How do you conditionally render elements using v-if?,<p v-if='isVisible'>Visible</p>,Frontend Developer,Beginner,Vue.js,code related
+How do you loop through an array using v-for?,<li v-for='item in items' :key='item.id'>{{ item.name }}</li>,Frontend Developer,Beginner,Vue.js,code related
+How do you bind an attribute dynamically using v-bind?,<img v-bind:src='imageUrl'>,Frontend Developer,Beginner,Vue.js,code related
+What is the difference between v-if and v-show?,v-if conditionally renders elements; v-show toggles visibility via CSS.,Frontend Developer,Intermediate,Vue.js,normal
+What is the purpose of the 'key' attribute in v-for?,It helps Vue track element identity for efficient updates.,Frontend Developer,Intermediate,Vue.js,normal
+What is the Vue instance lifecycle?,"It includes creation, mounting, updating, and destruction phases.",Frontend Developer,Intermediate,Vue.js,normal
+What is the created() lifecycle hook?,It runs after the instance is created but before mounting.,Frontend Developer,Intermediate,Vue.js,normal
+What is the mounted() lifecycle hook?,It runs after the component is mounted to the DOM.,Frontend Developer,Intermediate,Vue.js,normal
+What is a computed property?,A cached property that updates only when its dependencies change.,Frontend Developer,Intermediate,Vue.js,normal
+What is a watcher in Vue.js?,A function that watches a data property and reacts to changes.,Frontend Developer,Intermediate,Vue.js,normal
+What is Vue Router?,The official routing library for Vue.js to build SPAs.,Frontend Developer,Intermediate,Vue.js,normal
+What is the difference between router-link and router.push?,router-link is a component; router.push is a programmatic method.,Frontend Developer,Intermediate,Vue.js,normal
+What is a slot in Vue.js?,A placeholder for content passed from a parent to a child component.,Frontend Developer,Intermediate,Vue.js,normal
+What is the difference between global and local components?,Global components are registered with Vue.component; local ones inside components.,Frontend Developer,Intermediate,Vue.js,normal
+What is the purpose of the 'emit' method?,To send custom events from child to parent components.,Frontend Developer,Intermediate,Vue.js,normal
+What is the difference between methods and computed properties?,Methods run every time; computed properties are cached.,Frontend Developer,Intermediate,Vue.js,normal
+What is the purpose of the 'watch' option?,To perform side effects in response to data changes.,Frontend Developer,Intermediate,Vue.js,normal
+What is the purpose of filters in Vue.js?,To format output in templates.,Frontend Developer,Intermediate,Vue.js,normal
+Can you create custom filters?,"Yes, using Vue.filter().",Frontend Developer,Intermediate,Vue.js,normal
+What is the purpose of the 'ref' attribute?,To access DOM elements or component instances directly.,Frontend Developer,Intermediate,Vue.js,normal
+What is the purpose of the 'v-once' directive?,It renders the element and skips future updates.,Frontend Developer,Intermediate,Vue.js,normal
+How do you test Vue components?,Using tools like Vue Test Utils and Jest.,Frontend Developer,Intermediate,Vue.js,normal
+How do you create a component with props in Vue?,"Vue.component('child', { props: ['title'], template: '<h1>{{ title }}</h1>' });",Frontend Developer,Intermediate,Vue.js,code related
+How do you use watch to react to a property change?,"watch: { message(newVal, oldVal) { console.log(newVal); } }",Frontend Developer,Intermediate,Vue.js,code related
+How do you programmatically navigate with Vue Router?,this.$router.push({ name: 'home' }),Frontend Developer,Intermediate,Vue.js,code related
+How do you use a computed property for derived state?,computed: { reversedMessage() { return this.message.split('').reverse().join('') } },Frontend Developer,Intermediate,Vue.js,code related
+How do you emit a custom event from a child component?,"this.$emit('customEvent', payload)",Frontend Developer,Intermediate,Vue.js,code related
+How do you use a named slot in Vue?,<slot name='header'></slot>,Frontend Developer,Intermediate,Vue.js,code related
+What is Vuex?,A state management pattern and library for Vue.js applications.,Frontend Developer,Advanced,Vue.js,normal
+What are the core concepts of Vuex?,"State, getters, mutations, actions, and modules.",Frontend Developer,Advanced,Vue.js,normal
+What is the difference between mutations and actions in Vuex?,Mutations are synchronous; actions can be asynchronous.,Frontend Developer,Advanced,Vue.js,normal
+What is a mixin in Vue.js?,A reusable piece of logic that can be shared across components.,Frontend Developer,Advanced,Vue.js,normal
+What is a scoped slot?,A slot that allows passing data from child to parent via slot-scope.,Frontend Developer,Advanced,Vue.js,normal
+What is the difference between synchronous and asynchronous components?,Async components are loaded on demand; sync ones are bundled.,Frontend Developer,Advanced,Vue.js,normal
+What is server-side rendering (SSR) in Vue.js?,Rendering Vue components on the server and sending HTML to the client.,Frontend Developer,Advanced,Vue.js,normal
+What is Nuxt.js?,A framework built on Vue.js for SSR and static site generation.,Frontend Developer,Advanced,Vue.js,normal
+What is the Composition API?,"A new API in Vue 3 for organizing logic using setup(), reactive(), etc.",Frontend Developer,Advanced,Vue.js,normal
+What is the difference between reactive() and ref()?,reactive() makes an object reactive; ref() wraps a primitive value.,Frontend Developer,Advanced,Vue.js,normal
+What is the setup() function?,The entry point for Composition API logic in a component.,Frontend Developer,Advanced,Vue.js,normal
+What is teleport in Vue 3?,A built-in component to render content outside the current DOM hierarchy.,Frontend Developer,Advanced,Vue.js,normal
+What is the purpose of defineComponent?,To define a component using Composition API with better type inference.,Frontend Developer,Advanced,Vue.js,normal
+What is the difference between shallowReactive and reactive?,shallowReactive only makes top-level properties reactive.,Frontend Developer,Advanced,Vue.js,normal
+What is the purpose of watchEffect?,It automatically tracks reactive dependencies and re-runs when they change.,Frontend Developer,Advanced,Vue.js,normal
+What is the difference between watch and watchEffect?,watch is explicit and lazy; watchEffect is eager and automatic.,Frontend Developer,Advanced,Vue.js,normal
+What is Pinia?,"A modern state management library for Vue 3, replacing Vuex.",Frontend Developer,Advanced,Vue.js,normal
+What is the difference between Pinia and Vuex?,"Pinia is simpler, modular, and uses Composition API.",Frontend Developer,Advanced,Vue.js,normal
+What is the purpose of shallowMount in testing?,It renders a component without rendering its child components.,Frontend Developer,Advanced,Vue.js,normal
+What is hydration in SSR?,The process of attaching Vue’s reactivity to server-rendered HTML.,Frontend Developer,Advanced,Vue.js,normal
+How do you create a custom directive in Vue?,"Vue.directive('my-directive', { bind(el, binding) { el.style.color = binding.value; } })",Frontend Developer,Advanced,Vue.js,code related
+How do you create a mixin in Vue?,const myMixin = { methods: { hello() { console.log('Hello'); } } }; export default { mixins: [myMixin] },Frontend Developer,Advanced,Vue.js,code related
+How do you programmatically navigate in Vue Router?,this.$router.push({ name: 'routeName' }),Frontend Developer,Advanced,Vue.js,code related
+How do you use Vuex for state management?,"const store = new Vuex.Store({ state: {}, mutations: {}, actions: {} }); this.$store.commit('mutationName')",Frontend Developer,Advanced,Vue.js,code related
+How do you register a dynamic component in Vue?,<component :is='currentComponent'></component>,Frontend Developer,Advanced,Vue.js,code related
+How do you implement SSR with Vue?,Use Nuxt.js or Vue Server Renderer to render components on the server and send HTML.,Frontend Developer,Advanced,Vue.js,code related
+What is Angular?,Angular is a TypeScript-based front-end framework developed by Google for building single-page applications.,Frontend Developer,Beginner,Angular,normal
+What is a component in Angular?,"A component controls a part of the UI and consists of a TypeScript class, HTML template, and CSS styles.",Frontend Developer,Beginner,Angular,normal
+What is a module in Angular?,"A module is a container for a group of related components, directives, pipes, and services.",Frontend Developer,Beginner,Angular,normal
+What is a directive in Angular?,A directive is a class that adds behavior to elements in the DOM.,Frontend Developer,Beginner,Angular,normal
+What is data binding in Angular?,It is the mechanism to coordinate parts of a template with parts of a component.,Frontend Developer,Beginner,Angular,normal
+What are the types of data binding?,"Interpolation, property binding, event binding, and two-way binding.",Frontend Developer,Beginner,Angular,normal
+What is two-way data binding?,It allows synchronization of data between the model and the view using [(ngModel)].,Frontend Developer,Beginner,Angular,normal
+What is a service in Angular?,A service is a class that provides reusable business logic and can be injected into components.,Frontend Developer,Beginner,Angular,normal
+What is routing in Angular?,Routing allows navigation between different views or components.,Frontend Developer,Beginner,Angular,normal
+What is the ngOnInit lifecycle hook?,It is called once after the component is initialized.,Frontend Developer,Beginner,Angular,normal
+What is the purpose of ngIf and ngFor?,ngIf conditionally includes elements; ngFor iterates over a list.,Frontend Developer,Beginner,Angular,normal
+What is the Angular CLI?,"A command-line tool to scaffold, build, and manage Angular projects.",Frontend Developer,Beginner,Angular,normal
+What is the difference between ng build and ng serve?,ng build compiles the app for deployment; ng serve runs a dev server.,Frontend Developer,Beginner,Angular,normal
+What is the purpose of ngClass in Angular?,It allows you to add or remove CSS classes dynamically based on conditions.,Frontend Developer,Beginner,Angular,normal
+What is the purpose of ngStyle in Angular?,It allows you to set inline styles dynamically on elements.,Frontend Developer,Beginner,Angular,normal
+What is the purpose of ngModel?,It provides two-way data binding between a form input and a component property.,Frontend Developer,Beginner,Angular,normal
+What is the use of <router-outlet> in Angular?,It acts as a placeholder in the template where routed components are displayed.,Frontend Developer,Beginner,Angular,normal
+How do you create a basic Angular component?,"@Component({ selector: 'app-hello', template: '<h1>Hello</h1>' }) export class HelloComponent {}",Frontend Developer,Beginner,Angular,code related
+How do you bind a property in Angular?,<h1 [innerText]='title'></h1>,Frontend Developer,Beginner,Angular,code related
+How do you bind a click event in Angular?,<button (click)='onClick()'>Click</button>,Frontend Developer,Beginner,Angular,code related
+How do you create a two-way data binding in Angular?,<input [(ngModel)]='name'>,Frontend Developer,Beginner,Angular,code related
+How do you conditionally display an element in Angular?,<p *ngIf='isVisible'>Visible</p>,Frontend Developer,Beginner,Angular,code related
+How do you loop through a list in Angular?,<li *ngFor='let item of items'>{{ item.name }}</li>,Frontend Developer,Beginner,Angular,code related
+What is the difference between AngularJS and Angular?,AngularJS is based on JavaScript; Angular is a complete rewrite using TypeScript and component-based architecture.,Frontend Developer,Intermediate,Angular,normal
+What is the purpose of NgModule?,It defines a compilation context for components and organizes the application structure.,Frontend Developer,Intermediate,Angular,normal
+What is the difference between structural and attribute directives?,Structural directives change the DOM layout; attribute directives change appearance or behavior.,Frontend Developer,Intermediate,Angular,normal
+What is dependency injection in Angular?,A design pattern where components receive their dependencies from an external source.,Frontend Developer,Intermediate,Angular,normal
+What is the purpose of HttpClient?,It is used to make HTTP requests to external APIs or servers.,Frontend Developer,Intermediate,Angular,normal
+What is RxJS?,A library for reactive programming using observables.,Frontend Developer,Intermediate,Angular,normal
+What is an observable?,An observable is a stream of data that can be observed and reacted to over time.,Frontend Developer,Intermediate,Angular,normal
+What is a custom pipe?,A user-defined pipe that transforms data in a specific way.,Frontend Developer,Intermediate,Angular,normal
+What is a route guard?,A service that controls access to routes based on conditions.,Frontend Developer,Intermediate,Angular,normal
+What is the difference between ActivatedRoute and Router?,ActivatedRoute provides route-specific info; Router is used to navigate programmatically.,Frontend Developer,Intermediate,Angular,normal
+What is the difference between ngOnInit and constructor?,Constructor is used for dependency injection; ngOnInit is for initialization logic.,Frontend Developer,Intermediate,Angular,normal
+What is the async pipe?,It subscribes to an observable or promise and returns the latest value.,Frontend Developer,Intermediate,Angular,normal
+What is the difference between template-driven and reactive forms?,Template-driven forms use directives; reactive forms use explicit form control objects.,Frontend Developer,Intermediate,Angular,normal
+What is FormBuilder?,A service that helps create form controls and groups in reactive forms.,Frontend Developer,Intermediate,Angular,normal
+What is the purpose of Validators in Angular?,"They enforce rules on form inputs like required, minLength, etc.",Frontend Developer,Intermediate,Angular,normal
+What is ng-content?,A directive that allows content projection into components.,Frontend Developer,Intermediate,Angular,normal
+What is Jasmine?,A testing framework used with Angular for writing unit tests.,Frontend Developer,Intermediate,Angular,normal
+What is Karma?,A test runner that executes tests in real browsers.,Frontend Developer,Intermediate,Angular,normal
+What is the purpose of the async/await syntax in Angular services?,To simplify asynchronous code using Promises.,Frontend Developer,Intermediate,Angular,normal
+What is the purpose of the ng-template directive?,It defines a template that can be rendered conditionally or dynamically.,Frontend Developer,Intermediate,Angular,normal
+How do you subscribe to an observable in Angular?,this.myService.getData().subscribe(data => this.items = data);,Frontend Developer,Intermediate,Angular,code related
+How do you bind form controls in a reactive form?,"this.form = this.fb.group({name: ['', Validators.required]});",Frontend Developer,Intermediate,Angular,code related
+How do you emit a custom event from a child component?,this.myEvent.emit(data);,Frontend Developer,Intermediate,Angular,code related
+How do you navigate programmatically using Router?,this.router.navigate(['/home']);,Frontend Developer,Intermediate,Angular,code related
+How do you access route parameters in Angular?,this.route.params.subscribe(params => console.log(params['id']));,Frontend Developer,Intermediate,Angular,code related
+How do you create a service using Angular CLI?,ng generate service my-service,Frontend Developer,Intermediate,Angular,code related
+What is lazy loading in Angular?,A technique to load feature modules only when needed to improve performance.,Frontend Developer,Advanced,Angular,normal
+What is change detection in Angular?,It is the process of tracking changes in component data and updating the view.,Frontend Developer,Advanced,Angular,normal
+What is the difference between default and OnPush change detection?,OnPush only checks for changes when inputs change or events occur.,Frontend Developer,Advanced,Angular,normal
+What is Ahead-of-Time (AOT) compilation?,AOT compiles Angular HTML and TypeScript code before the browser downloads it.,Frontend Developer,Advanced,Angular,normal
+What is the purpose of zone.js?,It helps Angular detect and respond to asynchronous operations.,Frontend Developer,Advanced,Angular,normal
+What is the Renderer2 service?,An abstraction for DOM manipulation to ensure platform compatibility.,Frontend Developer,Advanced,Angular,normal
+What is the difference between ViewChild and ContentChild?,ViewChild accesses elements in the component’s view; ContentChild accesses projected content.,Frontend Developer,Advanced,Angular,normal
+What is a standalone component?,A component that does not require declaration in an NgModule (Angular 14+).,Frontend Developer,Advanced,Angular,normal
+What is the purpose of TestBed?,It configures and initializes the environment for unit testing components and services.,Frontend Developer,Advanced,Angular,normal
+What is Ahead-of-Time (AOT) compilation?,AOT compiles Angular HTML and TypeScript code before the browser downloads it.,Frontend Developer,Advanced,Angular,normal
+What is the purpose of ngZone?,It allows fine-grained control over Angular’s change detection behavior.,Frontend Developer,Advanced,Angular,normal
+What is the difference between Renderer and ElementRef?,Renderer is safer and platform-independent; ElementRef gives direct DOM access.,Frontend Developer,Advanced,Angular,normal
+What is the purpose of the HttpInterceptor?,It intercepts HTTP requests/responses to modify or handle them globally.,Frontend Developer,Advanced,Angular,normal
+What is the difference between Subject and BehaviorSubject in RxJS?,BehaviorSubject holds the latest value; Subject does not.,Frontend Developer,Advanced,Angular,normal
+What is the difference between map and switchMap in RxJS?,map transforms values; switchMap cancels previous inner observables.,Frontend Developer,Advanced,Angular,normal
+What is the purpose of trackBy in ngFor?,It improves performance by tracking items in a list using a unique identifier instead of re-rendering the entire list.,Frontend Developer,Advanced,Angular,normal
+What is the purpose of ContentChildren in Angular?,It allows access to multiple projected content elements inside a component.,Frontend Developer,Advanced,Angular,normal
+How can you optimize Angular change detection?,"Using OnPush strategy, immutables, trackBy in lists, and ngZone.runOutsideAngular for heavy computations.",Frontend Developer,Advanced,Angular,normal
+What is the purpose of ViewEncapsulation in Angular?,It defines how component styles are applied and whether they affect the global DOM or stay scoped to the component.,Frontend Developer,Advanced,Angular,normal
+How do you create a dynamic component in Angular?,By using ComponentFactoryResolver or ViewContainerRef.createComponent() to instantiate components at runtime.,Frontend Developer,Advanced,Angular,normal
+How do you implement lazy loading for a module in Angular?,"{ path: 'admin', loadChildren: () => import('./admin/admin.module').then(m => m.AdminModule) }",Frontend Developer,Advanced,Angular,code related
+How do you create a custom structural directive?,"@Directive({ selector: '[appIfLoggedIn]' }) export class IfLoggedInDirective { constructor(private viewContainer: ViewContainerRef, private templateRef: TemplateRef<any>) {} }",Frontend Developer,Advanced,Angular,code related
+How do you use Angular's HttpInterceptor to modify requests?,"export class AuthInterceptor implements HttpInterceptor { intercept(req: HttpRequest<any>, next: HttpHandler) { const cloned = req.clone({ headers: req.headers.set('Authorization', 'Bearer token') }); return next.handle(cloned); } }",Frontend Developer,Advanced,Angular,code related
+How do you implement state management using NgRx?,StoreModule.forRoot(reducers); this.store.dispatch(new LoadItems()); this.items$ = this.store.select(selectItems);,Frontend Developer,Advanced,Angular,code related
+How do you create a dynamic component in Angular?,const factory = this.resolver.resolveComponentFactory(DynamicComponent); this.viewContainerRef.createComponent(factory);,Frontend Developer,Advanced,Angular,code related
+How do you implement route guards to protect routes?,"export class AuthGuard implements CanActivate { canActivate(route: ActivatedRouteSnapshot, state: RouterStateSnapshot) { return this.authService.isLoggedIn(); } }",Frontend Developer,Advanced,Angular,code related
+What is the difference between classification and regression?,Classification predicts categories; regression predicts continuous values.,AI Engineer,Beginner,Data Science,normal
+What is a decision tree?,A model that splits data into branches based on feature values to make predictions.,AI Engineer,Beginner,Data Science,normal
+What is standard deviation?,A measure of the amount of variation or dispersion in a dataset.,AI Engineer,Beginner,Data Science,normal
+"What is the difference between mean, median, and mode?",Mean is the average; median is the middle value; mode is the most frequent value.,AI Engineer,Beginner,Data Science,normal
+What is logistic regression?,A classification algorithm that models the probability of a binary outcome.,AI Engineer,Beginner,Data Science,normal
+What is linear regression?,A regression algorithm that models the relationship between input and output using a linear equation.,AI Engineer,Beginner,Data Science,normal
+What is EDA?,Exploratory Data Analysis is the process of analyzing datasets to summarize their main characteristics.,AI Engineer,Beginner,Data Science,normal
+What is a histogram?,A graphical representation of the distribution of numerical data.,AI Engineer,Beginner,Data Science,normal
+What is correlation?,A statistical measure that expresses the extent to which two variables are linearly related.,AI Engineer,Beginner,Data Science,normal
+What is a dataset?,"A collection of data, often presented in tabular form, used for analysis.",AI Engineer,Beginner,Data Science,normal
+What is a feature in machine learning?,An individual measurable property or characteristic used as input for a model.,AI Engineer,Beginner,Data Science,normal
+What is a label in machine learning?,The output or target value that a model is trained to predict.,AI Engineer,Beginner,Data Science,normal
+What is a scatter plot?,A graph that shows the relationship between two variables using points.,AI Engineer,Beginner,Data Science,normal
+What is a box plot?,"A graphical representation of data showing the median, quartiles, and outliers.",AI Engineer,Beginner,Data Science,normal
+What is a categorical variable?,"A variable that represents categories or groups, not numerical values.",AI Engineer,Beginner,Data Science,normal
+What is a numerical variable?,A variable that represents numbers and can be measured or counted.,AI Engineer,Beginner,Data Science,normal
+What is a correlation coefficient?,A statistical measure that indicates the strength and direction of a linear relationship between two variables.,AI Engineer,Beginner,Data Science,normal
+What is a missing value?,A data point that has no recorded value for a feature or column.,AI Engineer,Beginner,Data Science,normal
+What is data cleaning?,The process of detecting and correcting errors or inconsistencies in data to improve quality.,AI Engineer,Beginner,Data Science,normal
+What is supervised learning?,Supervised learning uses labeled data to train a model to predict outputs.,AI Engineer,Beginner,Data Science,normal
+How do you create a Pandas DataFrame from a CSV file?,Use pd.read_csv('file.csv') to read a CSV file into a DataFrame.,AI Engineer,Beginner,Data Science,code related
+How do you select a column from a DataFrame?,Use df['column_name'] or df.column_name to select a column.,AI Engineer,Beginner,Data Science,code related
+How do you filter rows in a DataFrame?,Use df[df['column'] > value] to filter rows based on a condition.,AI Engineer,Beginner,Data Science,code related
+How do you check for missing values in a DataFrame?,Use df.isnull().sum() to count missing values per column.,AI Engineer,Beginner,Data Science,code related
+How do you plot a histogram using Matplotlib?,Use plt.hist(data) to plot a histogram of a dataset.,AI Engineer,Beginner,Data Science,code related
+How do you calculate the mean of a column in Pandas?,Use df['column'].mean() to calculate the mean.,AI Engineer,Beginner,Data Science,code related
+What is overfitting in machine learning?,Overfitting occurs when a model learns noise in the training data and performs poorly on new data.,AI Engineer,Intermediate,Data Science,normal
+What is a confusion matrix?,A table used to evaluate the performance of a classification model by showing true/false positives and negatives.,AI Engineer,Intermediate,Data Science,normal
+What is precision and recall?,Precision is the ratio of true positives to predicted positives; recall is the ratio of true positives to actual positives.,AI Engineer,Intermediate,Data Science,normal
+What is feature engineering?,The process of transforming raw data into features that improve model performance.,AI Engineer,Intermediate,Data Science,normal
+What is cross-validation?,A technique to evaluate model performance by splitting data into training and validation sets multiple times.,AI Engineer,Intermediate,Data Science,normal
+What is a p-value?,The probability of observing the data assuming the null hypothesis is true.,AI Engineer,Intermediate,Data Science,normal
+What is normalization?,"Scaling data to a range, typically [0,1], to improve model performance.",AI Engineer,Intermediate,Data Science,normal
+What is standardization?,Transforming data to have zero mean and unit variance.,AI Engineer,Intermediate,Data Science,normal
+What is a null hypothesis?,A default assumption that there is no effect or difference.,AI Engineer,Intermediate,Data Science,normal
+What is hypothesis testing?,A statistical method to determine if there is enough evidence to reject the null hypothesis.,AI Engineer,Intermediate,Data Science,normal
+What is a type I error?,Rejecting a true null hypothesis (false positive).,AI Engineer,Intermediate,Data Science,normal
+What is a type II error?,Failing to reject a false null hypothesis (false negative).,AI Engineer,Intermediate,Data Science,normal
+What is a random forest?,An ensemble of decision trees trained on random subsets of data and features.,AI Engineer,Intermediate,Data Science,normal
+What is a confusion between accuracy and precision?,Accuracy measures overall correctness; precision focuses on positive prediction quality.,AI Engineer,Intermediate,Data Science,normal
+What is a heatmap?,A data visualization technique that shows the magnitude of a phenomenon as color.,AI Engineer,Intermediate,Data Science,normal
+What is a time series?,A sequence of data points collected or recorded at time intervals.,AI Engineer,Intermediate,Data Science,normal
+What is anomaly detection?,Identifying rare items or events that differ significantly from the majority of the data.,AI Engineer,Intermediate,Data Science,normal
+What is a recommendation system?,A system that suggests items to users based on preferences or behavior.,AI Engineer,Intermediate,Data Science,normal
+What is A/B testing?,A method of comparing two versions of a product to determine which performs better.,AI Engineer,Intermediate,Data Science,normal
+What is a pipeline in machine learning?,A sequence of data processing steps chained together for reproducibility and efficiency.,AI Engineer,Intermediate,Data Science,normal
+What is SMOTE?,Synthetic Minority Over-sampling Technique used to balance imbalanced datasets.,AI Engineer,Intermediate,Data Science,normal
+How do you split data into training and testing sets in Python?,"Use train_test_split(X, y, test_size=0.2, random_state=42) from sklearn.model_selection.",AI Engineer,Intermediate,Data Science,code related
+How do you implement standard scaling using Scikit-learn?,Use StandardScaler().fit_transform(X) to standardize features.,AI Engineer,Intermediate,Data Science,code related
+How do you implement one-hot encoding in Python?,Use pd.get_dummies(df['column']) or OneHotEncoder from sklearn.,AI Engineer,Intermediate,Data Science,code related
+How do you train a Random Forest classifier?,"Use RandomForestClassifier().fit(X_train, y_train) from sklearn.",AI Engineer,Intermediate,Data Science,code related
+How do you compute a confusion matrix in Python?,"Use confusion_matrix(y_true, y_pred) from sklearn.metrics.",AI Engineer,Intermediate,Data Science,code related
+How do you generate a heatmap of a correlation matrix?,"Use sns.heatmap(df.corr(), annot=True) from Seaborn.",AI Engineer,Intermediate,Data Science,code related
+What is the bias-variance tradeoff?,The balance between underfitting (high bias) and overfitting (high variance).,AI Engineer,Advanced,Data Science,normal
+What is a ROC curve?,A plot showing the tradeoff between true positive rate and false positive rate at various thresholds.,AI Engineer,Advanced,Data Science,normal
+What is AUC?,Area Under the ROC Curve; measures model's ability to distinguish between classes.,AI Engineer,Advanced,Data Science,normal
+What is the central limit theorem?,It states that the sampling distribution of the mean approaches a normal distribution as sample size increases.,AI Engineer,Advanced,Data Science,normal
+What is dimensionality reduction?,Reducing the number of input variables while preserving important information.,AI Engineer,Advanced,Data Science,normal
+What is PCA?,Principal Component Analysis is a technique for dimensionality reduction by projecting data onto principal components.,AI Engineer,Advanced,Data Science,normal
+What is bootstrapping?,A resampling technique used to estimate statistics on a population by sampling with replacement.,AI Engineer,Advanced,Data Science,normal
+What is bagging?,An ensemble method that trains multiple models on different subsets of data and averages their predictions.,AI Engineer,Advanced,Data Science,normal
+What is boosting?,"An ensemble method that trains models sequentially, each correcting the errors of the previous one.",AI Engineer,Advanced,Data Science,normal
+What is gradient boosting?,A boosting technique that builds models sequentially to minimize a loss function.,AI Engineer,Advanced,Data Science,normal
+What is multicollinearity?,"A situation where independent variables are highly correlated, affecting model stability.",AI Engineer,Advanced,Data Science,normal
+What is regularization?,A technique to prevent overfitting by adding a penalty to the loss function.,AI Engineer,Advanced,Data Science,normal
+What is L1 and L2 regularization?,L1 (Lasso) adds absolute value penalty; L2 (Ridge) adds squared penalty.,AI Engineer,Advanced,Data Science,normal
+What is ARIMA?,AutoRegressive Integrated Moving Average is a model for time series forecasting.,AI Engineer,Advanced,Data Science,normal
+What is collaborative filtering?,A recommendation method based on user-item interactions.,AI Engineer,Advanced,Data Science,normal
+What is content-based filtering?,A recommendation method based on item features and user preferences.,AI Engineer,Advanced,Data Science,normal
+What is data leakage?,"When information from outside the training dataset is used to create the model, leading to overfitting.",AI Engineer,Advanced,Data Science,normal
+What is model drift?,When a model’s performance degrades over time due to changes in data patterns.,AI Engineer,Advanced,Data Science,normal
+What is the difference between supervised and unsupervised learning?,Supervised learning uses labeled data; unsupervised learning finds patterns in unlabeled data.,AI Engineer,Advanced,Data Science,normal
+How do you perform hyperparameter tuning using GridSearchCV in Scikit-learn?,"Use GridSearchCV(estimator, param_grid, scoring='accuracy', cv=5) and fit it on the training data.",AI Engineer,Advanced,Data Science,code related
+How do you implement cross-validation manually in Python?,Use KFold from sklearn.model_selection to split data and loop through each fold to train and validate a model.,AI Engineer,Advanced,Data Science,code related
+How do you handle imbalanced datasets for classification?,"Use techniques like SMOTE, class_weight in models, or resampling with Pandas/Numpy.",AI Engineer,Advanced,Data Science,code related
+How do you build a pipeline in Scikit-learn?,"Use Pipeline([('step_name', TransformerOrEstimator()), ...]) to chain preprocessing and model steps.",AI Engineer,Advanced,Data Science,code related
+How do you implement feature selection using Recursive Feature Elimination (RFE)?,"Use RFE(estimator, n_features_to_select=k) from sklearn.feature_selection and fit it on the dataset.",AI Engineer,Advanced,Data Science,code related
+How do you handle large datasets that do not fit into memory?,"Use libraries like Dask or PySpark, or process the data in chunks with Pandas read_csv(..., chunksize=n).",AI Engineer,Advanced,Data Science,code related
+What is the difference between a data scientist and a machine learning engineer?,A data scientist focuses on data analysis and insights; an ML engineer focuses on building and deploying ML models.,AI Engineer,Beginner,ML Engineer,normal
+What is the machine learning pipeline?,"A sequence of steps including data collection, preprocessing, training, evaluation, and deployment.",AI Engineer,Beginner,ML Engineer,normal
+What is model overfitting?,When a model learns noise in the training data and performs poorly on unseen data.,AI Engineer,Beginner,ML Engineer,normal
+What is cross-validation?,A method to evaluate model performance by splitting data into multiple train/test sets.,AI Engineer,Beginner,ML Engineer,normal
+What is gradient descent?,An optimization algorithm that minimizes the loss function by updating weights iteratively.,AI Engineer,Beginner,ML Engineer,normal
+What is the difference between precision and recall?,Precision measures correctness of positive predictions; recall measures coverage of actual positives.,AI Engineer,Beginner,ML Engineer,normal
+What is a confusion matrix?,A table showing true/false positives and negatives for classification models.,AI Engineer,Beginner,ML Engineer,normal
+What is a learning rate?,A hyperparameter that controls how much the model weights are updated during training.,AI Engineer,Beginner,ML Engineer,normal
+What is a loss function?,A function that measures the difference between predicted and actual values.,AI Engineer,Beginner,ML Engineer,normal
+What is label encoding?,Converting categorical labels into numeric form.,AI Engineer,Beginner,ML Engineer,normal
+What is one-hot encoding?,Representing categorical variables as binary vectors.,AI Engineer,Beginner,ML Engineer,normal
+What is a baseline model?,A simple model used as a reference point for evaluating more complex models.,AI Engineer,Beginner,ML Engineer,normal
+What is regularization?,A technique to prevent overfitting by adding a penalty to the loss function.,AI Engineer,Intermediate,ML Engineer,normal
+What is the difference between L1 and L2 regularization?,L1 adds absolute value penalty (sparse models); L2 adds squared penalty (smooth models).,AI Engineer,Intermediate,ML Engineer,normal
+What is the difference between batch and online learning?,Batch learning trains on the full dataset; online learning updates the model incrementally.,AI Engineer,Intermediate,ML Engineer,normal
+What is stochastic gradient descent?,A variant of gradient descent that updates weights using one sample at a time.,AI Engineer,Intermediate,ML Engineer,normal
+What is early stopping?,A regularization technique that stops training when validation performance degrades.,AI Engineer,Intermediate,ML Engineer,normal
+What is hyperparameter tuning?,The process of selecting the best model parameters using techniques like grid search or random search.,AI Engineer,Intermediate,ML Engineer,normal
+What is the ROC curve?,A plot of true positive rate vs false positive rate at various thresholds.,AI Engineer,Intermediate,ML Engineer,normal
+What is AUC?,Area under the ROC curve; measures model's ability to distinguish between classes.,AI Engineer,Intermediate,ML Engineer,normal
+What is feature selection?,The process of selecting the most relevant features for model training.,AI Engineer,Intermediate,ML Engineer,normal
+What is feature importance?,A measure of how much each feature contributes to the model's predictions.,AI Engineer,Intermediate,ML Engineer,normal
+What is model interpretability?,The ability to understand and explain how a model makes decisions.,AI Engineer,Intermediate,ML Engineer,normal
+What is a pipeline in scikit-learn?,A tool to chain preprocessing and modeling steps into a single object.,AI Engineer,Intermediate,ML Engineer,normal
+What is model serialization?,Saving a trained model to disk for later use or deployment.,AI Engineer,Intermediate,ML Engineer,normal
+What is model serving?,Deploying a trained model to respond to real-time or batch predictions.,AI Engineer,Intermediate,ML Engineer,normal
+What is the difference between CPU and GPU training?,"GPUs are optimized for parallel computation, making them faster for large ML tasks.",AI Engineer,Intermediate,ML Engineer,normal
+What is transfer learning?,"Using a pre-trained model on a new, related task to improve performance.",AI Engineer,Intermediate,ML Engineer,normal
+What is fine-tuning?,Adjusting a pre-trained model's weights on a new dataset.,AI Engineer,Intermediate,ML Engineer,normal
+What is the difference between softmax and sigmoid?,Softmax outputs probabilities for multiple classes; sigmoid is for binary classification.,AI Engineer,Intermediate,ML Engineer,normal
+What is class imbalance?,When one class significantly outnumbers others in a dataset.,AI Engineer,Intermediate,ML Engineer,normal
+What is ensemble learning?,Combining multiple models to improve performance.,AI Engineer,Intermediate,ML Engineer,normal
+What is bagging?,Training multiple models on different subsets of data and averaging their predictions.,AI Engineer,Intermediate,ML Engineer,normal
+What is boosting?,Sequentially training models to correct errors of previous ones.,AI Engineer,Intermediate,ML Engineer,normal
+What is the vanishing gradient problem?,"When gradients become too small during backpropagation, hindering learning in deep networks.",AI Engineer,Advanced,ML Engineer,normal
+What is model drift?,When a model's performance degrades over time due to changes in data distribution.,AI Engineer,Advanced,ML Engineer,normal
+What is data leakage?,"When information from outside the training dataset is used to train the model, leading to overfitting.",AI Engineer,Advanced,ML Engineer,normal
+What is SHAP?,SHAP (SHapley Additive exPlanations) explains model predictions using game theory.,AI Engineer,Advanced,ML Engineer,normal
+What is ONNX?,Open Neural Network Exchange format for model interoperability across frameworks.,AI Engineer,Advanced,ML Engineer,normal
+What is TensorFlow Serving?,A system for serving TensorFlow models in production environments.,AI Engineer,Advanced,ML Engineer,normal
+What is MLOps?,A set of practices to deploy and maintain ML models reliably and efficiently.,AI Engineer,Advanced,ML Engineer,normal
+What is SMOTE?,Synthetic Minority Over-sampling Technique to balance imbalanced datasets.,AI Engineer,Advanced,ML Engineer,normal
+What is XGBoost?,An optimized gradient boosting library for high performance and speed.,AI Engineer,Advanced,ML Engineer,normal
+What is a production-ready model?,"A model that is tested, monitored, and deployed in a real-world environment.",AI Engineer,Advanced,ML Engineer,normal
+What is model monitoring?,Tracking model performance and behavior in production.,AI Engineer,Advanced,ML Engineer,normal
+What is concept drift?,When the relationship between input and output variables changes over time.,AI Engineer,Advanced,ML Engineer,normal
+What is a model registry?,A centralized store for managing model versions and metadata.,AI Engineer,Advanced,ML Engineer,normal
+What is the difference between offline and online evaluation?,Offline uses historical data; online uses live data and A/B testing.,AI Engineer,Advanced,ML Engineer,normal
+What is a serving latency?,The time it takes for a model to return a prediction after receiving input.,AI Engineer,Advanced,ML Engineer,normal
+What is a train-test split?,Dividing data into training and testing sets to evaluate model performance.,AI Engineer,Beginner,ML Engineer,normal
+What is a decision tree?,A model that splits data into branches to make predictions.,AI Engineer,Beginner,ML Engineer,normal
+What is a random forest?,An ensemble of decision trees to improve accuracy and reduce overfitting.,AI Engineer,Beginner,ML Engineer,normal
+What is a support vector machine?,A model that finds the optimal hyperplane to separate classes.,AI Engineer,Beginner,ML Engineer,normal
+What is k-nearest neighbors?,A model that predicts a sample's label based on the labels of its nearest neighbors.,AI Engineer,Beginner,ML Engineer,normal
+What is a neural network?,"A model inspired by the human brain, using layers of neurons to learn patterns.",AI Engineer,Beginner,ML Engineer,normal
+What is a perceptron?,"The simplest type of neural network, with a single layer of neurons.",AI Engineer,Beginner,ML Engineer,normal
+What is a hyperparameter?,A configuration value for a model that is set before training.,AI Engineer,Beginner,ML Engineer,normal
+What is federated learning?,A distributed ML approach where models are trained across multiple devices without sharing raw data.,AI Engineer,Advanced,ML Engineer,normal
+What is quantization in ML?,Reducing the precision of model weights and activations to optimize memory and computation.,AI Engineer,Advanced,ML Engineer,normal
+What is knowledge distillation?,A technique where a smaller model (student) learns from a larger model (teacher) to improve efficiency.,AI Engineer,Advanced,ML Engineer,normal
+What is a causal model?,A model designed to identify cause-effect relationships rather than just correlations.,AI Engineer,Advanced,ML Engineer,normal
+What is adversarial machine learning?,Techniques that create inputs to deliberately fool models and test their robustness.,AI Engineer,Advanced,ML Engineer,normal
+How do you implement a simple linear regression in Python using scikit-learn?,"Use from sklearn.linear_model import LinearRegression; model = LinearRegression(); model.fit(X_train, y_train).",AI Engineer,Beginner,ML Engineer,code related
+How do you split a dataset into training and testing sets in Python?,"Use from sklearn.model_selection import train_test_split; X_train, X_test, y_train, y_test = train_test_split(X, y, test_size=0.2).",AI Engineer,Beginner,ML Engineer,code related
+How do you implement a decision tree classifier in Python?,"Use from sklearn.tree import DecisionTreeClassifier; clf = DecisionTreeClassifier(); clf.fit(X_train, y_train).",AI Engineer,Beginner,ML Engineer,code related
+How do you implement k-nearest neighbors classifier in Python?,"Use from sklearn.neighbors import KNeighborsClassifier; knn = KNeighborsClassifier(n_neighbors=3); knn.fit(X_train, y_train).",AI Engineer,Beginner,ML Engineer,code related
+How do you evaluate a classification model using accuracy score in Python?,"Use from sklearn.metrics import accuracy_score; accuracy_score(y_test, y_pred).",AI Engineer,Beginner,ML Engineer,code related
+How do you visualize data with matplotlib in Python?,"Use import matplotlib.pyplot as plt; plt.plot(x, y); plt.show().",AI Engineer,Beginner,ML Engineer,code related
+How do you implement a random forest classifier in Python?,"Use from sklearn.ensemble import RandomForestClassifier; clf = RandomForestClassifier(n_estimators=100); clf.fit(X_train, y_train).",AI Engineer,Intermediate,ML Engineer,code related
+How do you perform feature scaling with StandardScaler in Python?,Use from sklearn.preprocessing import StandardScaler; scaler = StandardScaler(); X_scaled = scaler.fit_transform(X).,AI Engineer,Intermediate,ML Engineer,code related
+How do you implement cross-validation in scikit-learn?,"Use from sklearn.model_selection import cross_val_score; scores = cross_val_score(model, X, y, cv=5).",AI Engineer,Intermediate,ML Engineer,code related
+How do you implement a pipeline combining preprocessing and modeling in scikit-learn?,"Use from sklearn.pipeline import Pipeline; pipe = Pipeline([('scaler', StandardScaler()), ('clf', LogisticRegression())]); pipe.fit(X_train, y_train).",AI Engineer,Intermediate,ML Engineer,code related
+How do you implement grid search for hyperparameter tuning in scikit-learn?,"Use from sklearn.model_selection import GridSearchCV; gs = GridSearchCV(model, param_grid, cv=5); gs.fit(X_train, y_train).",AI Engineer,Intermediate,ML Engineer,code related
+How do you handle missing values in a pandas DataFrame?,Use df.fillna(value) or df.dropna() to fill or remove missing values.,AI Engineer,Intermediate,ML Engineer,code related
+How do you implement a custom neural network in PyTorch?,"Define a class inheriting from nn.Module, implement __init__() and forward() methods, then train using DataLoader and optimizer.",AI Engineer,Advanced,ML Engineer,code related
+How do you implement a custom loss function in TensorFlow/Keras?,"Define a function taking y_true and y_pred returning a tensor loss; pass it to model.compile(loss=custom_loss, optimizer=...).",AI Engineer,Advanced,ML Engineer,code related
+How do you perform hyperparameter tuning with GridSearchCV for a pipeline?,"Define a Pipeline, set param_grid, then use GridSearchCV(pipe, param_grid, cv=5); gs.fit(X_train, y_train).",AI Engineer,Advanced,ML Engineer,code related
+How do you implement early stopping in Keras?,"Use keras.callbacks.EarlyStopping(monitor='val_loss', patience=5); pass it as callbacks to model.fit.",AI Engineer,Advanced,ML Engineer,code related
+How do you save and load a trained PyTorch model?,"Use torch.save(model.state_dict(), 'model.pth') to save; model.load_state_dict(torch.load('model.pth')); model.eval() to load.",AI Engineer,Advanced,ML Engineer,code related
+How do you implement a custom transformer in scikit-learn?,Create a class inheriting from BaseEstimator and TransformerMixin; implement fit() and transform(); use it in a Pipeline.,AI Engineer,Advanced,ML Engineer,code related
